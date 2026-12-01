@@ -182,10 +182,11 @@
 
 .mobile-auth-actions { display: none; }
 @media (max-width: 760px) {
-  .header-actions .mobile-auth-actions { display: flex; align-items: center; gap: 6px; }
+  /* Keep the compact header from overflowing now that guest controls stay visible. */
+  .header-actions .mobile-auth-actions { display: none !important; }
   .mobile-auth-actions a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 8px; white-space: nowrap; font-size: 12px; font-weight: 600; text-decoration: none; color: inherit; }
   .mobile-auth-actions .mobile-signup-link { background: #b79a62; color: #151515; border-radius: 4px; }
-  .header-actions .account-link:not(.account-link-authenticated) { display: none; }
+  .header-actions .account-link:not(.account-link-authenticated) { display: inline-flex; width: 34px; min-width: 34px; height: 44px; min-height: 44px; }
   .mobile-nav-auth { border-bottom: 1px solid rgba(183,154,98,.35); margin-bottom: 8px; }
   .mobile-auth-actions a:focus-visible { outline: 2px solid #b79a62; outline-offset: 2px; }
 }
