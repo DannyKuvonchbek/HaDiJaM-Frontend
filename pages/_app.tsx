@@ -15,6 +15,7 @@ import "../scss/pc/screen.scss";
 import "../scss/pc/typography.scss";
 import "../scss/pc/admin/admin.scss";
 import "../scss/mobile/responsive.scss";
+import "../scss/light-theme.scss";
 
 export default function App({ Component, pageProps }: AppProps) {
   const client = useApollo(pageProps.initialApolloState);

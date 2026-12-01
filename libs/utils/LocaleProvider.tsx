@@ -48,6 +48,18 @@ const catalogTranslations: Record<Exclude<Locale, "en">, Record<string, string>>
   }
 };
 
+const collectionTranslations: Record<Exclude<Locale, "en">, Record<string, string>> = {
+  uz: {
+    "HaDiJaM Maison Edit": "HaDiJaM tanlovi", "Tashkent · Seoul · Geneva": "Toshkent · Seul · Jeneva", "Explore fine gold, considered gemstones, and timepieces from trusted ateliers — selected for craft, quality, and enduring style.": "Ishonchli ustaxonalar tanlagan nafis oltin buyumlar, qimmatbaho toshlar va soatlarni ko‘ring.", "Gold selection": "Oltin tanlovi", "Every piece": "Har bir buyum", "Carefully curated": "Sinchiklab tanlangan", "Refine your search": "Kolleksiyani saralash", "Search by style or name": "Uslub yoki nom bo‘yicha qidirish", "Style, karat, or item name…": "Uslub, karat yoki buyum nomi…", "Show matching pieces": "Mos buyumlarni ko‘rsatish"
+  },
+  ko: {
+    "HaDiJaM Maison Edit": "HaDiJaM 메종 셀렉션", "Tashkent · Seoul · Geneva": "타슈켄트 · 서울 · 제네바", "Explore fine gold, considered gemstones, and timepieces from trusted ateliers — selected for craft, quality, and enduring style.": "신뢰할 수 있는 공방이 엄선한 파인 골드와 보석, 시계를 만나보세요.", "Gold selection": "골드 셀렉션", "Every piece": "모든 제품", "Carefully curated": "세심하게 엄선", "Refine your search": "컬렉션 필터", "Search by style or name": "스타일 또는 이름으로 검색", "Style, karat, or item name…": "스타일, 캐럿 또는 제품명…", "Show matching pieces": "제품 보기"
+  },
+  ru: {
+    "HaDiJaM Maison Edit": "Выбор HaDiJaM", "Tashkent · Seoul · Geneva": "Ташкент · Сеул · Женева", "Explore fine gold, considered gemstones, and timepieces from trusted ateliers — selected for craft, quality, and enduring style.": "Откройте украшения из золота, драгоценные камни и часы от проверенных мастерских.", "Gold selection": "Подборка золота", "Every piece": "Каждое изделие", "Carefully curated": "Тщательно отобрано", "Refine your search": "Фильтры коллекции", "Search by style or name": "Поиск по стилю или названию", "Style, karat, or item name…": "Стиль, проба или название…", "Show matching pieces": "Показать изделия"
+  }
+};
+
 type LocaleContextValue = { locale: Locale; setLocale: (locale: Locale) => void; t: (text: string) => string };
 const LocaleContext = createContext<LocaleContextValue | null>(null);
 
@@ -62,7 +74,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     window.localStorage.setItem(STORAGE_KEY, next);
     document.documentElement.lang = next;
   }, []);
-  const t = useCallback((text: string) => locale === "en" ? text : translations[locale][text] ?? additionalTranslations[locale][text] ?? catalogTranslations[locale][text] ?? text, [locale]);
+  const t = useCallback((text: string) => locale === "en" ? text : translations[locale][text] ?? additionalTranslations[locale][text] ?? catalogTranslations[locale][text] ?? collectionTranslations[locale][text] ?? text, [locale]);
   const value = useMemo(() => ({ locale, setLocale, t }), [locale, setLocale, t]);
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
 }

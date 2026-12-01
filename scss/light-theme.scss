@@ -1,0 +1,1800 @@
+/* Midnight Sapphire & Morganite HaDiJaM theme. Loaded after page styles on purpose. */
+:root {
+  color-scheme: light;
+  --obsidian: #1B2432;
+  --canvas: #F7F7FA;
+  --surface: #ffffff;
+  --gold: #384860;
+  --champagne: #D9C3A5;
+  --silk: #E8CCD7;
+  --muted: #505D6D;
+  --line: rgba(56, 72, 96, .16);
+}
+
+html,
+body,
+#__next {
+  min-height: 100%;
+  color: #1B2432;
+  background: #F7F7FA;
+}
+
+body { color: #1B2432; }
+
+/* Navigation */
+.site-header { background: rgba(255,255,255,.97) !important; border-bottom-color: #E1E1E8 !important; box-shadow: 0 5px 22px rgba(45,48,57,.045); }
+.top-ribbon { color: #505D6D !important; background: #F7F7FA !important; border-bottom-color: #E8CCD7 !important; }
+.brand-wordmark strong,.footer-brand-lockup strong { color: #384860 !important; }
+.brand-wordmark small,.footer-brand-lockup small { color: #8A97A8 !important; }
+.desktop-nav a,.language-button,.header-actions .MuiIconButton-root { color: #384860 !important; }
+.desktop-nav a:hover,.desktop-nav a.active { color: #384860 !important; }
+.site-header :is(svg,.MuiSvgIcon-root),.site-header button,.site-header [role="button"] { color:#384860 !important; }
+.site-header .account-link :is(svg,.MuiSvgIcon-root) { color:#fff !important; }
+.site-header .brand-lockup img { mix-blend-mode:multiply; }
+.mobile-nav { background: #fff !important; box-shadow: 0 18px 30px rgba(35,40,50,.12) !important; }
+.mobile-menu-button.MuiIconButton-root { color: #384860 !important; }
+
+/* Home hero and its editorial sections */
+.hero-section {
+  color: #1B2432 !important;
+  background: radial-gradient(ellipse at 76% 46%, rgba(232,204,215,.32), transparent 38%), linear-gradient(110deg,#F7F7FA 0%,#F7F7FA 58%,#F7F7FA 100%) !important;
+  border-bottom-color: #E8CCD7 !important;
+}
+.hero-copy h1,.section-heading h2,.trust-intro h2,.atelier-copy h2,.salon-content h2,
+.category-section,.home-services,.home-reviews,.home-trust,.home-popular { color: #1B2432 !important; }
+.eyebrow,.category-index,.product-seller,.home-service-image > span,.home-service-card > div > a,
+.home-review-stars,.footer-title,.hero-proof b,.hero-metrics b,.hero-metrics strong {
+  color:#384860 !important;
+}
+.section-heading :is(a,svg,.MuiSvgIcon-root),.text-link svg,.home-service-card svg,
+.home-review-grid svg,.product-card svg { color:#384860 !important; }
+.home-trust .trust-icon,.hero-assurances article > :first-child {
+  color:#384860 !important;
+  background:#FDF1F1 !important;
+  border-color:#E8CCD7 !important;
+}
+.hero-metrics,.hero-proof { color:#505D6D !important; }
+.hero-copy h1 em,.hero-copy h1 em * { color: #384860 !important; }
+.hero-lede,.hero-proof,.hero-bottom,.section-subtitle,.home-empty-products { color: #505D6D !important; }
+.hero-metrics b,.hero-metrics strong { color:#384860 !important; }
+.hero-metrics small,.hero-metrics span { color:#505D6D !important; }
+.hero-assurances article {
+  color:#1B2432 !important;
+  background:#fff !important;
+  border:1px solid #E1E1E8 !important;
+  box-shadow:0 8px 26px rgba(56,72,96,.07);
+}
+.hero-assurances article :is(h3,strong,p,span,small) { color:#1B2432 !important; }
+.hero-assurances article p,.hero-assurances article small { color:#505D6D !important; }
+.hero-assurances article :is(svg,.MuiSvgIcon-root) { color:#384860 !important; }
+.hero-art-frame { background: linear-gradient(145deg,rgba(56,72,96,.14),rgba(255,255,255,.72)) !important; box-shadow: 0 24px 60px rgba(42,39,31,.15) !important; }
+.hero-stamp { background: #fff !important; box-shadow: 0 10px 30px rgba(42,39,31,.12) !important; }
+.hero-stamp small { color: #505D6D !important; }
+.button-quiet { color: #384860 !important; border-color: rgba(56,72,96,.42) !important; }
+.button-gold,.account-link,.home-trust .button:not(.button-quiet) {
+  color: #fff !important;
+  background: linear-gradient(135deg,#384860 0%,#4E5A6C 72%,#8A97A8 100%) !important;
+  border-color: #384860 !important;
+  box-shadow: 0 8px 24px rgba(56,72,96,.16) !important;
+}
+.button-gold:hover,.account-link:hover { color:#fff !important; background:linear-gradient(135deg,#4E5A6C,#384860) !important; }
+.product-favorite.MuiIconButton-root { color:#384860 !important; background:rgba(255,255,255,.92) !important; }
+.product-badge { color:#384860 !important; background:rgba(247,247,250,.94) !important; border-color:rgba(56,72,96,.25) !important; }
+.home-review-stars { color:#C5A880 !important; }
+.text-link { color: #384860 !important; }
+.category-tile { border-color: rgba(56,72,96,.24) !important; }
+.featured-section { color: #1B2432 !important; background: linear-gradient(180deg,#EEF2F9,#F7F7FA) !important; border-top-color: #E1E1E8 !important; border-bottom-color: #E8CCD7 !important; }
+.product-card,.home-popular .product-card,.home-service-card,.home-review-grid article {
+  color: #1B2432 !important;
+  background: #fff !important;
+  border-color: #E1E1E8 !important;
+  box-shadow: 0 8px 24px rgba(35,40,50,.055);
+}
+.product-name,.home-service-card h3,.home-review-person strong { color: #1B2432 !important; }
+.product-card :is(svg,.MuiSvgIcon-root),.home-service-card :is(svg,.MuiSvgIcon-root),
+.home-review-grid article :is(svg,.MuiSvgIcon-root),.home-trust article :is(svg,.MuiSvgIcon-root) {
+  color:#384860 !important;
+}
+.product-copy p,.home-service-card p,.home-review-grid article > p,.home-review-person small { color: #505D6D !important; }
+.product-price-row { border-top-color: #E1E1E8 !important; }
+.home-service-card > div > a { color: #384860 !important; }
+.home-service-card h3 { color:#1B2432 !important; font-size:16px !important; }
+.home-service-card p { color:#505D6D !important; font-size:11px !important; line-height:1.6 !important; }
+.home-service-card > div > a { font-size:10px !important; }
+.home-service-image > span { color:#fff !important; background:rgba(27,36,50,.76) !important; }
+.section-subtitle { color:#505D6D !important; font-size:13px !important; }
+.product-price-row strong { color:#384860 !important; font-size:15px !important; font-weight:700 !important; }
+.product-seller { color:#505D6D !important; }
+
+/* Keep editorial copy legible over the cinematic showroom video. */
+.home-partner-banner .home-partner-copy { color:#F8F6F1 !important; }
+.home-partner-banner .home-partner-copy > .eyebrow { color:#E4C56A !important; text-shadow:0 1px 8px rgba(0,0,0,.65); }
+.home-partner-banner .home-partner-copy h2 { color:#FFFFFF !important; text-shadow:0 2px 16px rgba(0,0,0,.62); }
+.home-partner-banner .home-partner-copy p { color:#F1EEE7 !important; text-shadow:0 1px 8px rgba(0,0,0,.75); }
+
+/* Shared interior pages */
+.site-footer { color: #384860 !important; background: #EEF2F9 !important; border-top-color: #e3dece !important; }
+.footer-main > div:not(.footer-brand),.footer-main p,.footer-brand p,.footer-bottom { color: #505D6D !important; }
+.footer-title { color: #384860 !important; }
+.notification-popover,.header-search-dialog { color: #1B2432 !important; background: #fff !important; border-color: #E1E1E8 !important; box-shadow: 0 20px 60px rgba(35,40,50,.16) !important; }
+.header-search-form { background: #fff !important; border-bottom-color: #E1E1E8 !important; }
+.header-search-form input,.header-search-result { color: #1B2432 !important; }
+.header-search-close,.header-search-result:hover { color: #384860 !important; background: #F7F7FA !important; }
+.header-search-hint,.header-search-form input::placeholder { color: #505D6D !important; }
+
+.service-redesign,.service-workflow { color: #1B2432 !important; background: #F7F7FA !important; }
+.service-searchbar,.service-trustbar,.service-card-redesign,.service-steps article,
+.service-estimate-card,.service-master-grid article,.service-faq-visual aside,
+.service-closing,.workflow-bench,.workflow-metrics>div,.workflow-protocol,
+.workflow-section,.workflow-ledger-card,.workflow-size-result,.workflow-contact,
+.workflow-journey article,.atelier-booking-hero-copy,.atelier-booking-panel,
+.atelier-booking-summary,.atelier-standard,.atelier-repair-features article,
+.service-bookings-panel,.contact-switcher,.contact-master-profile,.contact-phone-grid article,
+.contact-concierge,.contact-chat,.contact-salons {
+  color: #1B2432 !important;
+  background-color: #fff !important;
+  border-color: #E1E1E8 !important;
+  box-shadow: 0 8px 24px rgba(35,40,50,.045);
+}
+.workflow-choice,.workflow-metal-grid button,.workflow-stone-grid button,.workflow-person,
+.workflow-size-grid select,.workflow-input-grid input,.workflow-section textarea,
+.workflow-date-grid button,.workflow-time-grid button,.workflow-upload,.workflow-total,
+.atelier-contact-grid input,.atelier-contact-grid textarea,.contact-dispatch input,
+.contact-dispatch select,.contact-dispatch textarea,.contact-chat-form input {
+  color: #1B2432 !important;
+  background: #F7F7FA !important;
+  border-color: #E1E1E8 !important;
+}
+.workflow-section :is(h1,h2,h3,h4,p,label),.workflow-ledger-card :is(h1,h2,h3,h4,p,label),
+.service-redesign :is(h1,h2,h3,h4,p),.service-workflow :is(h1,h2,h3,h4,p),
+.service-master-grid article :is(h3,p,small),.service-closing :is(h2,p),
+.contact-concierge :is(h1,h2,h3,p),.contact-chat :is(h1,h2,h3,p) { color: #384860 !important; }
+.workflow-choice,.workflow-person,.workflow-chips button,.workflow-date-grid button,.workflow-time-grid button { color: #384860 !important; }
+.workflow-choice:hover,.workflow-person:hover,.workflow-date-grid button:hover,.workflow-time-grid button:hover { border-color: rgba(56,72,96,.52) !important; }
+
+/* Page canvas and common panels: keep photographs and overlays intact. */
+main { color: #1B2432; }
+main > section:not(.hero-section):not(.featured-section) { color: #1B2432; }
+.section-shell,.shell { color: inherit; }
+.MuiPaper-root:not(.MuiAlert-root),.MuiPopover-paper,.MuiMenu-paper {
+  color: #1B2432;
+  background-color: #fff;
+  border-color: #E1E1E8;
+}
+.MuiInputBase-root,.MuiOutlinedInput-root { color: #1B2432 !important; }
+.MuiIconButton-root,.MuiButtonBase-root.MuiIconButton-root { color:#384860; }
+.MuiOutlinedInput-notchedOutline { border-color: #E1E1E8 !important; }
+.MuiInputBase-input::placeholder { color: #8A97A8 !important; opacity: 1; }
+
+/* Services sections use the Sage Blossom & Platinum palette from Stitch. */
+.home-services,.service-redesign,.service-workflow,.service-catalog,.service-protocol,
+.service-estimator,.service-masters,.service-faq-section {
+  color:#24332A !important;
+  background:#FAFBF9 !important;
+}
+.home-services :is(h1,h2,h3,h4),.service-redesign :is(h1,h2,h3,h4),
+.service-workflow :is(h1,h2,h3,h4),.service-catalog :is(h1,h2,h3,h4),
+.service-protocol :is(h1,h2,h3,h4),.service-estimator :is(h1,h2,h3,h4),
+.service-masters :is(h1,h2,h3,h4),.service-faq-section :is(h1,h2,h3,h4) {
+  color:#24332A !important;
+}
+.home-services :is(p,small),.service-redesign :is(p,small),.service-workflow :is(p,small),
+.service-catalog :is(p,small),.service-protocol :is(p,small),.service-estimator :is(p,small),
+.service-masters :is(p,small),.service-faq-section :is(p,small) {
+  color:#505D6D !important;
+}
+.home-service-card,.service-card-redesign,.service-steps article,.service-estimate-card,
+.service-master-grid article,.service-faq-visual aside,.service-closing,
+.workflow-bench,.workflow-metrics>div,.workflow-protocol,.workflow-section,
+.workflow-ledger-card,.workflow-journey article,.atelier-booking-panel,
+.atelier-booking-summary,.atelier-standard,.atelier-repair-features article,
+.service-bookings-panel {
+  color:#24332A !important;
+  background:#fff !important;
+  border-color:#E2EAE5 !important;
+  box-shadow:0 10px 28px rgba(36,51,42,.06) !important;
+}
+.home-service-card :is(h3,strong),.service-card-redesign :is(h3,strong),
+.service-master-grid article :is(h3,strong),.service-estimate-card :is(h3,strong),
+.service-steps article :is(h3,strong),.service-faq-visual aside :is(b,strong),
+.workflow-section :is(label,strong),.workflow-ledger-card :is(label,strong) {
+  color:#24332A !important;
+}
+.home-service-card p,.service-card-redesign p,.service-master-grid article p,
+.service-estimate-card p,.service-steps article p,.service-faq-visual aside p,
+.service-closing p,.workflow-section p,.workflow-ledger-card p {
+  color:#505D6D !important;
+}
+.home-services :is(svg,.MuiSvgIcon-root),.service-redesign :is(svg,.MuiSvgIcon-root),
+.service-workflow :is(svg,.MuiSvgIcon-root),.service-catalog :is(svg,.MuiSvgIcon-root),
+.service-protocol :is(svg,.MuiSvgIcon-root),.service-estimator :is(svg,.MuiSvgIcon-root),
+.service-masters :is(svg,.MuiSvgIcon-root),.service-faq-section :is(svg,.MuiSvgIcon-root) {
+  color:#5B6E62 !important;
+}
+.home-service-card :is([class*="icon"],[class*="badge"]),
+.service-card-redesign :is([class*="icon"],[class*="badge"]),
+.service-master-grid article :is([class*="icon"],[class*="badge"]) {
+  color:#5B6E62 !important;
+  background-color:#D8E2DC !important;
+  border-color:#CCD5C8 !important;
+}
+.home-service-image > span,.service-redesign [class*="eyebrow"],
+.service-workflow [class*="eyebrow"],.service-section-heading > span,
+.service-master-grid article > div > span,.service-master-grid article label {
+  color:#5B6E62 !important;
+}
+.home-service-image > span {
+  background:rgba(216,226,220,.96) !important;
+  border:1px solid #CCD5C8 !important;
+  box-shadow:0 3px 12px rgba(36,51,42,.12) !important;
+}
+.service-redesign a,.service-workflow a,.service-catalog a,.service-masters a,
+.service-faq-section a,.home-services a:not(.button) { color:#5B6E62 !important; }
+.home-service-card > div > a span { color:#5B6E62 !important; }
+.home-services .section-heading :is(svg,.MuiSvgIcon-root),
+.home-service-card :is(svg,.MuiSvgIcon-root) { color:#5B6E62 !important; }
+.home-service-card p { color:#53635A !important; }
+.home-service-card h3 { color:#24332A !important; }
+.home-services .section-subtitle { color:#53635A !important; }
+.home-service-card:hover {
+  border-color:#CCD5C8 !important;
+  box-shadow:0 14px 34px rgba(36,51,42,.12) !important;
+}
+
+/* Keep the homepage assurance / service-standard copy readable in Sage. */
+.home-trust .trust-intro > .eyebrow { color:#5B6E62 !important; }
+.home-trust .trust-intro h2 { color:#24332A !important; }
+.home-trust .trust-intro h2 em { color:#5B6E62 !important; }
+.home-trust .trust-intro > p,
+.home-trust .trust-grid article p { color:#53635A !important; }
+.home-trust .trust-grid article h3 { color:#24332A !important; }
+.home-trust .trust-grid article { border-bottom-color:#CCD5C8 !important; }
+.home-trust .trust-icon {
+  color:#5B6E62 !important;
+  background:#D8E2DC !important;
+  border-color:#CCD5C8 !important;
+}
+.home-trust .trust-icon :is(svg,.MuiSvgIcon-root) { color:#5B6E62 !important; }
+.home-trust-photo > span { color:#D8E2DC !important; }
+.home-trust .button:not(.button-quiet) {
+  color:#fff !important;
+  background:#5B6E62 !important;
+  border-color:#5B6E62 !important;
+  box-shadow:0 8px 24px rgba(91,110,98,.2) !important;
+}
+
+/* Carry Sage Blossom & Platinum through every service page and booking state. */
+.service-redesign > :is(.service-hero,.service-catalog,.service-protocol,.service-estimator,
+  .service-masters,.service-faq-section) {
+  color:#24332A !important;
+  background:#FAFBF9 !important;
+}
+.service-redesign .service-hero-glow { opacity:.32; }
+.service-redesign :is(.service-eyebrow,.service-section-heading>a,.service-meta,
+  .service-photo-meta,.service-card-copy .text-link,.service-steps article>span,
+  .service-steps article>b,.service-estimate-card>.service-estimate-price,
+  .service-master-grid article>div>span,.service-master-grid label,
+  .service-faq-visual aside>b,.service-faq-list article>button span,
+  .service-closing .service-salon-location) { color:#5B6E62 !important; }
+.service-redesign .service-eyebrow i {
+  background:#5B6E62 !important;
+  box-shadow:0 0 10px rgba(91,110,98,.28) !important;
+}
+.service-redesign .service-hero h1 em { color:#5B6E62 !important; }
+.service-redesign .service-searchbar label span { color:#5B6E62 !important; }
+.service-redesign :is(h1,h2,h3,h4,strong,b,label,.service-card-copy h3) { color:#24332A !important; }
+.service-redesign :is(p,small,.service-searchbar select,.service-location,
+  .service-photo-badge small,.service-photo-meta b,.service-master-grid article>div>span small,
+  .service-master-grid article>div>small,.service-estimate-card dt,
+  .service-estimate-card dd,.service-diagnostic p,.service-faq-list article>p) {
+  color:#53635A !important;
+}
+.service-redesign :is(.service-searchbar,.service-trustbar,.service-tabs,
+  .service-card-redesign,.service-steps article,.service-estimator-inner,
+  .service-estimate-card,.service-master-grid article,.service-faq-visual aside,
+  .service-faq-list article,.service-closing) {
+  color:#24332A !important;
+  background:#fff !important;
+  border-color:#D8E2DC !important;
+  box-shadow:0 10px 28px rgba(36,51,42,.055) !important;
+}
+.service-redesign :is(.service-searchbar label,.service-searchbar select,.service-location,
+  .service-tabs button,.service-choice-row button,.service-speed button,
+  .service-diagnostic,.service-faq-list article>button,.service-closing button.ghost) {
+  color:#3F5146 !important;
+  background:#F1F4F1 !important;
+  border-color:#D8E2DC !important;
+}
+.service-redesign .service-card-redesign .service-card-copy .text-link {
+  color:#fff !important;
+  background:#5B6E62 !important;
+  border-color:#5B6E62 !important;
+}
+.service-redesign .service-card-redesign .service-card-copy .text-link:hover,
+.service-redesign :is(.service-searchbar>button,.service-closing button:first-of-type,
+  .service-estimate-card>button,.service-faq-visual aside>button,
+  .service-master-grid button,.service-salon-cta):hover {
+  color:#fff !important;
+  background:#46584C !important;
+  border-color:#46584C !important;
+}
+.service-redesign .service-card-redesign .service-photo-meta {
+  color:#46584C !important;
+  background:rgba(241,244,241,.96) !important;
+  border-color:#CCD5C8 !important;
+}
+.service-redesign .service-card-redesign .service-photo-meta b { color:#79877D !important; }
+
+/* About Us uses a quiet ivory, sage and rosewood palette. */
+.about-page {
+  --about-gold: #6D8274;
+  --about-gold-bright: #557365;
+  --about-bg: #F8F6F1;
+  --about-surface: #FFFDFC;
+  --about-surface-raised: #F0F2EC;
+  --about-muted: #626E67;
+  color: #293A33 !important;
+  background: #F8F6F1 !important;
+}
+.about-page :is(h1,h2,h3,h4,b,strong) { color: #293A33; }
+.about-page :is(p,.about-breadcrumb,.about-stats span,.about-footnote,
+  .about-detail small,.about-phone-grid small,.about-contact-grid small,
+  .about-refund-facts small,.about-faq-item > p) { color: #626E67; }
+.about-page :is(.about-hero,.about-process,.about-social) { background: transparent !important; }
+.about-page .about-ambient {
+  background: rgba(200, 169, 119, .15);
+  filter: blur(115px);
+}
+.about-page .about-eyebrow,
+.about-page .about-hero h1 em,
+.about-page .about-card-foot,
+.about-page .about-detail > svg,
+.about-page .about-phone-grid svg,
+.about-page .about-contact-grid > a > svg,
+.about-page .about-social-card > small,
+.about-page .about-social-card > b,
+.about-page .about-faq-item > button svg,
+.about-page .about-refund-facts > div > svg { color: #557365 !important; }
+.about-page .about-hero-copy > .about-eyebrow,
+.about-page .about-stats,
+.about-page .about-refund-copy .about-eyebrow,
+.about-page .about-icon-box,
+.about-page .about-step-top span,
+.about-page .about-social-top i {
+  background: #EAF0EA !important;
+  border-color: #D6E1D7 !important;
+}
+.about-page .about-stats strong,
+.about-page .about-hallmark-card b { color: #E8D2B2 !important; }
+.about-page .about-hero-visual {
+  border-color: #D6C5A9;
+  background: #EAE5DC;
+  box-shadow: 0 22px 54px rgba(56, 63, 53, .13), 0 0 30px rgba(200, 169, 119, .13);
+}
+.about-page .about-image-shade { background: linear-gradient(180deg, #1f2d2610 38%, #1f2d26dc 100%); }
+.about-page .about-hallmark-card {
+  border-color: rgba(232, 210, 178, .48);
+  background: rgba(41, 58, 51, .92);
+}
+.about-page .about-icon-disc { color: #E8D2B2; background: rgba(232, 210, 178, .18); }
+.about-page .about-hallmark-card span:not(.about-icon-disc) { color: #F8F6F1; }
+.about-page .about-hallmark-card button,
+.about-page .about-modal-done,
+.about-page .about-faq-cta > a,
+.about-page .about-map-frame > a {
+  background: #557365 !important;
+  color: #fff !important;
+}
+.about-page .about-guarantee-band,
+.about-page .about-faq-band { background: #EEF1EB !important; }
+.about-page .about-secondary-button {
+  border-color: #C9D6CC;
+  background: #FFFDFC;
+  color: #557365;
+}
+.about-page .about-refund-card {
+  border-color: #D8DDD3;
+  background: radial-gradient(ellipse at 92% 110%, rgba(200, 169, 119, .18), transparent 50%), #FFFDFC;
+  box-shadow: 0 12px 32px rgba(41, 58, 51, .055);
+}
+.about-page .about-refund-facts > div,
+.about-page .about-guarantee-card,
+.about-page .about-step-card,
+.about-page .about-maison-info,
+.about-page .about-phone-grid a,
+.about-page .about-contact-grid > a,
+.about-page .about-social-card,
+.about-page .about-faq-item,
+.about-page .about-faq-cta {
+  color: #293A33 !important;
+  background: #FFFDFC !important;
+  border-color: #DDE3DC !important;
+  box-shadow: 0 10px 28px rgba(41, 58, 51, .055);
+}
+.about-page .about-refund-facts b,
+.about-page .about-faq-item > button { color: #293A33; }
+.about-page .about-guarantee-card:hover,
+.about-page .about-social-card:hover,
+.about-page .about-step-card:hover { border-color: #AFC2B4 !important; }
+.about-page .about-step-top strong { color: rgba(85, 115, 101, .34); }
+.about-page .about-maison-band { background: #E9EEE8 !important; }
+.about-page .about-map-frame {
+  border-color: #D2DCCF;
+  background: #E0E7E0;
+}
+.about-page .about-map-frame iframe { filter: grayscale(.3) saturate(.8) sepia(.06); }
+.about-page .about-faq-band { border-top-color: #DDE3DC; }
+.about-page .about-faq-item > p { border-top-color: #E7EAE4; }
+.about-page .about-faq-cta { border-color: #D5DFD5 !important; }
+.about-page .about-modal {
+  color: #293A33;
+  border-color: #D8C7AA;
+  background: #FFFDFC;
+  box-shadow: 0 24px 100px rgba(35, 45, 38, .28);
+}
+.about-page .about-modal h2 { color: #293A33; }
+.about-page .about-modal p { color: #626E67; }
+.about-page .about-modal p a { color: #557365; }
+.about-page .about-modal-close { border-color: #DDE3DC; background: #EEF1EB; color: #557365; }
+.about-page .about-modal > img { border-color: #D8C7AA; background: #F0F2EC; }
+
+/* Contact page: carry the same soft maison palette into forms and contact cards. */
+.contact-page {
+  --contact-gold: #557365;
+  --contact-text: #293A33;
+  --contact-muted: #626E67;
+  color: #293A33 !important;
+}
+.contact-page :is(h1,h2,h3,strong,b) { color: #293A33; }
+.contact-page :is(p,small,.contact-guild-count,.contact-atelier-meta,
+  .contact-phone-grid p,.contact-channel-copy p,.contact-dispatch > p,
+  .contact-privacy,.contact-concierge header > p,.contact-faq small,
+  .contact-salon-copy > p,.contact-salon-copy article span,
+  .contact-map-overlay small) { color: #626E67; }
+.contact-page .contact-heading h1 em,
+.contact-page .contact-concierge h2 em { color: #557365 !important; }
+.contact-page .contact-eyebrow,
+.contact-page .contact-live,
+.contact-page .contact-guild-count {
+  color: #557365 !important;
+  background: #EAF0EA !important;
+  border: 1px solid #D6E1D7;
+}
+.contact-page .contact-eyebrow i,
+.contact-page .contact-live i,
+.contact-page .contact-chat-top i { background: #7C9584; box-shadow: 0 0 10px rgba(85,115,101,.25); }
+.contact-page .contact-heading h1,
+.contact-page .contact-concierge h2,
+.contact-page .contact-atelier-heading h2,
+.contact-page .contact-section-title h2,
+.contact-page .contact-dispatch h2,
+.contact-page .contact-salon-copy h2 { color: #293A33 !important; }
+.contact-page .contact-switcher {
+  border-color: #DDE3DC !important;
+  background: #EEF1EB !important;
+  box-shadow: 0 8px 22px rgba(41,58,51,.045);
+}
+.contact-page .contact-switcher button { color: #626E67 !important; }
+.contact-page .contact-switcher button.selected {
+  color: #fff !important;
+  background: #557365 !important;
+  box-shadow: 0 7px 18px rgba(85,115,101,.2);
+}
+.contact-page .contact-switcher button small { color: #557365 !important; background: #DDE8DE !important; }
+.contact-page .contact-switcher button.selected small { color: #F8F6F1 !important; background: rgba(255,255,255,.16) !important; }
+.contact-page .contact-atelier-card,
+.contact-page .contact-channel-card,
+.contact-page .contact-phone-grid article,
+.contact-page .contact-dispatch,
+.contact-page .contact-concierge,
+.contact-page .contact-faq,
+.contact-page .contact-chat,
+.contact-page .contact-salons {
+  color: #293A33 !important;
+  background: #FFFDFC !important;
+  border-color: #DDE3DC !important;
+  box-shadow: 0 10px 28px rgba(41,58,51,.06) !important;
+}
+.contact-page .contact-atelier-card:hover,
+.contact-page .contact-channel-card:hover,
+.contact-page .contact-faq:hover,
+.contact-page .contact-faq.active { border-color: #B7C8B9 !important; background: #F6F8F4 !important; }
+.contact-page .contact-master-profile,
+.contact-page .contact-atelier-numbers > div,
+.contact-page .contact-channel-icon,
+.contact-page .contact-phone-grid article,
+.contact-page .contact-faq-number,
+.contact-page .contact-chat-top,
+.contact-page .contact-chat-form,
+.contact-page .contact-salon-copy article {
+  color: #293A33 !important;
+  background: #EEF2EC !important;
+  border-color: #DDE3DC !important;
+}
+.contact-page .contact-kicker,
+.contact-page .contact-atelier-title .contact-kicker,
+.contact-page .contact-channel-heading .material-symbols-outlined,
+.contact-page .contact-atelier-numbers > div > span .material-symbols-outlined,
+.contact-page .contact-phone-grid article > .material-symbols-outlined,
+.contact-page .contact-dispatch-label > .material-symbols-outlined,
+.contact-page .contact-privacy .material-symbols-outlined,
+.contact-page .contact-salon-copy article small { color: #557365 !important; }
+.contact-page .contact-atelier-status { color: #557365; background: #EAF0EA; }
+.contact-page .contact-master-initials { color: #557365; background: #EAF0EA; }
+.contact-page .contact-master-profile strong,
+.contact-page .contact-channel-heading h3,
+.contact-page .contact-phone-grid strong,
+.contact-page .contact-salon-copy article strong { color: #293A33; }
+.contact-page .contact-atelier-title h3,
+.contact-page .contact-atelier-numbers strong,
+.contact-page .contact-atelier-meta b,
+.contact-page .contact-master-profile strong { color: #293A33 !important; }
+.contact-page .contact-atelier-numbers .master-number strong,
+.contact-page .contact-atelier-numbers .master-number > span { color: #557365 !important; }
+.contact-page .contact-atelier-meta p,
+.contact-page .contact-atelier-numbers > div > span,
+.contact-page .contact-master-profile small { color: #626E67 !important; }
+.contact-page .contact-master-profile small,
+.contact-page .contact-atelier-numbers > div > span,
+.contact-page .contact-atelier-numbers .master-number small,
+.contact-page .contact-atelier-meta,
+.contact-page .contact-phone-grid p { color: #626E67; }
+.contact-page .contact-atelier-actions button,
+.contact-page .contact-channel-action,
+.contact-page .contact-submit,
+.contact-page .contact-chat-form button,
+.contact-page .contact-map-overlay a {
+  color: #fff !important;
+  background: #557365 !important;
+  box-shadow: none !important;
+}
+.contact-page .contact-atelier-actions button:last-child,
+.contact-page .contact-channel-action.muted { color: #557365 !important; background: #EAF0EA !important; }
+.contact-page .contact-channel-icon { color: #557365 !important; }
+.contact-page .contact-handle { color: #557365; }
+.contact-page .contact-dispatch-label > .material-symbols-outlined { color: #C7A878 !important; }
+.contact-page .contact-dispatch input,
+.contact-page .contact-dispatch select,
+.contact-page .contact-dispatch textarea,
+.contact-page .contact-chat-form input {
+  color: #293A33 !important;
+  background: #F8F6F1 !important;
+  border-color: #DDE3DC !important;
+}
+.contact-page .contact-dispatch label { color: #46584D !important; }
+.contact-page .contact-dispatch input::placeholder,
+.contact-page .contact-dispatch textarea::placeholder,
+.contact-page .contact-chat-form input::placeholder { color: #8A958E !important; }
+.contact-page .contact-dispatch input:focus,
+.contact-page .contact-dispatch select:focus,
+.contact-page .contact-dispatch textarea:focus,
+.contact-page .contact-chat-form input:focus { border-color: #7C9584 !important; box-shadow: 0 0 0 3px rgba(85,115,101,.12) !important; }
+.contact-page .contact-dispatch select option { color: #293A33; background: #FFFDFC; }
+.contact-page .contact-submit:hover,
+.contact-page .contact-atelier-actions button:hover,
+.contact-page .contact-channel-action:hover { background: #465F51 !important; }
+.contact-page .contact-concierge { background: #EEF1EB !important; }
+.contact-page .contact-faq { background: #FFFDFC !important; }
+.contact-page .contact-faq-number { color: #557365 !important; }
+.contact-page .contact-chat { background: #FFFDFC !important; }
+.contact-page .contact-chat-top { color: #293A33 !important; }
+.contact-page .contact-chat-top > span:last-child { color: #8B7660 !important; }
+.contact-page .contact-answer > .material-symbols-outlined,
+.contact-page .contact-map-overlay > .material-symbols-outlined { color: #557365 !important; background: #EAF0EA !important; }
+.contact-page .contact-answer > div { color: #46584D; background: #EEF2EC; }
+.contact-page .contact-answer b,
+.contact-page .contact-answer a { color: #557365; }
+.contact-page .contact-question-bubble { color: #453A2A; background: #E9DCC8; }
+.contact-page .contact-chat-form { background: #EEF1EB !important; }
+.contact-page .contact-salons { background: #EEF1EB !important; }
+.contact-page .contact-map-panel { background: #E4E9E1; }
+.contact-page .contact-map-panel iframe { filter: grayscale(.22) saturate(.76) sepia(.08); opacity: .82; }
+.contact-page .contact-map-overlay { border-color: #DDE3DC; background: rgba(255,253,250,.96); color: #293A33; }
+
+/* Product detail: stronger slate contrast and brighter ring gallery. */
+.product-detail { color: #1B2432 !important; }
+.product-detail .breadcrumbs { color: #586677 !important; font-size: 11px !important; }
+.product-detail .breadcrumbs span:last-child { color: #384860 !important; }
+.product-detail .detail-main-image {
+  border-color: #D5DEE8 !important;
+  background: #F0F3F7 !important;
+}
+.product-detail .detail-main-image.ring-detail-image {
+  background: #F0F3F7 !important;
+}
+.product-detail .detail-thumbnails button { background: #F0F3F7 !important; border-color: #D5DEE8 !important; }
+.product-detail .detail-thumbnails button.selected { border-color: #587794 !important; }
+.product-detail .detail-copy .eyebrow { color: #405C78 !important; font-size: 12px !important; }
+.product-detail .detail-copy h1 { color: #1B2432 !important; }
+.product-detail .detail-subtitle {
+  color: #536273 !important;
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+.product-detail .detail-rating { border-color: #DCE3EA !important; }
+.product-detail .detail-rating span { color: #C5A04B !important; font-size: 14px !important; }
+.product-detail .detail-rating small { color: #536273 !important; font-size: 11px !important; }
+.product-detail .detail-price { color: #384860 !important; font-size: 28px !important; }
+.product-detail .detail-price small {
+  color: #5B6877 !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+}
+.product-detail .detail-description {
+  color: #465568 !important;
+  font-size: 14px !important;
+  line-height: 1.75 !important;
+}
+.product-detail .detail-assurances { border-color: #DCE3EA !important; }
+.product-detail .detail-assurances > div { color: #405C78 !important; }
+.product-detail .detail-assurances strong { color: #293845 !important; font-size: 13px !important; }
+.product-detail .detail-assurances small { color: #586677 !important; font-size: 11px !important; line-height: 1.5 !important; }
+.product-detail .appointment-link { color: #405C78 !important; font-size: 12px !important; }
+
+/* Final auth palette: powder blue with restrained sapphire accents. */
+.auth-page:has(.auth-story) {
+  --auth-sage: #587794;
+  --auth-ink: #293845;
+  --auth-muted: #637584;
+  --auth-paper: #FCFDFE;
+  --auth-soft: #EDF3F7;
+}
+.auth-page:has(.auth-story) .auth-story {
+  border-color: rgba(183, 202, 218, .58);
+  background-image: linear-gradient(180deg, rgba(24, 42, 59, .58), rgba(24, 42, 59, .76)), url("/images/auth/sapphire-private-atelier.png");
+  background-position: center;
+}
+.auth-page:has(.auth-story) .auth-seal-card img {
+  object-position: 68% 70%;
+  border: 1px solid rgba(221, 232, 239, .32);
+}
+.auth-page:has(.auth-story) .auth-story h1 { color: #F8FBFD !important; }
+.auth-page:has(.auth-story) .auth-story-brand strong,
+.auth-page:has(.auth-story) .auth-story > .eyebrow,
+.auth-page:has(.auth-story) .auth-story h1 em,
+.auth-page:has(.auth-story) .auth-seal-card .eyebrow,
+.auth-page:has(.auth-story) .auth-trust-row b,
+.auth-page:has(.auth-story) .auth-story-foot b { color: #DDE8EF !important; }
+.auth-page:has(.auth-story) .auth-seal-card,
+.auth-page:has(.auth-story) .auth-trust-row > div {
+  border-color: rgba(221,232,239,.2);
+  background: rgba(39, 56, 71, .9);
+}
+.auth-page:has(.auth-story) .auth-seal-card h2,
+.auth-page:has(.auth-story) .auth-trust-row strong { color: #F8FBFD !important; }
+.auth-page:has(.auth-story) .auth-seal-card p,
+.auth-page:has(.auth-story) .auth-trust-row span,
+.auth-page:has(.auth-story) .auth-story > p { color: #E0E8ED !important; }
+.auth-page:has(.auth-story) .auth-card {
+  color: #293845 !important;
+  border-color: #D9E4EB !important;
+  background: #FCFDFE !important;
+}
+.auth-page:has(.auth-story) .auth-card :is(h2,strong) { color: #293845; }
+.auth-page:has(.auth-story) .auth-card-heading .eyebrow,
+.auth-page:has(.auth-story) .auth-field-caption,
+.auth-page:has(.auth-story) .auth-consent b,
+.auth-page:has(.auth-story) .auth-switch button,
+.auth-page:has(.auth-story) .auth-security,
+.auth-page:has(.auth-story) .auth-back { color: #587794 !important; }
+.auth-page:has(.auth-story) .auth-card-heading p,
+.auth-page:has(.auth-story) .auth-consent,
+.auth-page:has(.auth-story) .auth-switch,
+.auth-page:has(.auth-story) .auth-form > label:not(.auth-consent) { color: #637584; }
+.auth-page:has(.auth-story) .auth-mode,
+.auth-page:has(.auth-story) .auth-roles button,
+.auth-page:has(.auth-story) .auth-socials button {
+  border-color: #D9E4EB;
+  background: #EDF3F7;
+}
+.auth-page:has(.auth-story) .auth-mode button { color: #637584; }
+.auth-page:has(.auth-story) .auth-mode button.active {
+  color: #fff !important;
+  background: #587794 !important;
+  box-shadow: 0 5px 16px rgba(88,119,148,.2);
+}
+.auth-page:has(.auth-story) .auth-roles button { color: #293845; }
+.auth-page:has(.auth-story) .auth-roles button.selected {
+  border-color: #AFC3D2;
+  background: #F5F9FC;
+}
+.auth-page:has(.auth-story) .auth-roles button > b { color: #587794; background: #DFEAF1; }
+.auth-page:has(.auth-story) .auth-roles button small { color: #637584; }
+.auth-page:has(.auth-story) .auth-form input:not([type="checkbox"]) {
+  border-color: #D9E4EB;
+  background: #F7FAFC;
+  color: #293845;
+}
+.auth-page:has(.auth-story) .auth-form input:not([type="checkbox"]):focus {
+  border-color: #8FAAC0;
+  box-shadow: 0 0 0 3px rgba(88,119,148,.13);
+}
+.auth-page:has(.auth-story) .auth-form input::placeholder { color: #8796A2; }
+.auth-page:has(.auth-story) .auth-password-toggle { color: #587794; }
+.auth-page:has(.auth-story) .auth-password-toggle:hover,
+.auth-page:has(.auth-story) .auth-password-toggle:focus-visible { color: #405C78; background: #E8F0F5; }
+.auth-page:has(.auth-story) .auth-consent input { accent-color: #587794; }
+.auth-page:has(.auth-story) .auth-submit {
+  color: #fff !important;
+  background: #587794 !important;
+  border-color: #587794 !important;
+  box-shadow: 0 8px 20px rgba(88,119,148,.2) !important;
+}
+.auth-page:has(.auth-story) .auth-submit:hover { background: #405C78 !important; }
+.auth-page:has(.auth-story) .auth-divider { color: #748696; }
+.auth-page:has(.auth-story) .auth-divider::before,
+.auth-page:has(.auth-story) .auth-divider::after,
+.auth-page:has(.auth-story) .auth-switch { border-color: #D9E4EB; }
+.auth-page:has(.auth-story) .auth-socials button { color: #293845; }
+.auth-page:has(.auth-story) .auth-socials button:hover { border-color: #AFC3D2; background: #F5F9FC; }
+.auth-page:has(.auth-story) .form-success { color: #587794 !important; }
+.service-redesign .service-card-image .service-favorite.MuiIconButton-root {
+  color:#5B6E62 !important;
+  background:rgba(250,251,249,.96) !important;
+  border:1px solid #D8E2DC !important;
+}
+.service-redesign .service-card-image .service-favorite .MuiSvgIcon-root.saved {
+  color:#BD8C7D !important;
+  fill:#BD8C7D !important;
+}
+.service-redesign .entity-like-count {
+  color:#fff !important;
+  background:#5B6E62 !important;
+}
+.service-redesign .service-searchbar input { color:#24332A !important; }
+.service-redesign .service-searchbar input::placeholder { color:#79877D !important; }
+.service-redesign .service-photo-badge {
+  color:#fff !important;
+  background:rgba(36,51,42,.88) !important;
+  border-color:rgba(216,226,220,.65) !important;
+}
+.service-redesign .service-photo-badge :is(strong,small) { color:#F7FAF7 !important; }
+.service-redesign .service-photo-badge>span,
+.service-redesign .service-trustbar>div>span,
+.service-redesign .service-favorite {
+  color:#5B6E62 !important;
+  background:#D8E2DC !important;
+  border-color:#CCD5C8 !important;
+}
+.service-redesign .service-trustbar strong { color:#24332A !important; }
+.service-redesign .service-card-redesign:hover,
+.service-redesign .service-master-grid article:hover { border-color:#9EAE9F !important; }
+.service-redesign :is(.service-searchbar>button,.service-closing button:first-of-type,
+  .service-estimate-card>button,.service-faq-visual aside>button,
+  .service-master-grid button,.service-salon-cta) {
+  color:#fff !important;
+  background:#5B6E62 !important;
+  border-color:#5B6E62 !important;
+}
+.service-redesign :is(.service-tabs button.active,.service-choice-row button.active,
+  .service-speed button.active,.service-choice-row.metals button.active) {
+  color:#fff !important;
+  background:#5B6E62 !important;
+  border-color:#5B6E62 !important;
+}
+.service-redesign :is(.service-meta svg,.service-card-copy .text-link svg,
+  .service-favorite svg,.service-tabs svg,.service-salon-cta-icon) { color:#5B6E62 !important; }
+.service-redesign :is(button,a):focus-visible { outline:2px solid #BD8C7D !important; outline-offset:2px; }
+
+.service-workflow {
+  --wf-gold:#5B6E62 !important;
+  --wf-line:#D8E2DC !important;
+  color:#24332A !important;
+  background:#FAFBF9 !important;
+}
+.service-workflow :is(.workflow-hero,.workflow-lower) { color:#24332A !important; }
+.service-workflow :is(.workflow-kicker,.workflow-protocol-head small,
+  .workflow-lower>div:first-child>small,.workflow-breadcrumb b,.workflow-ref) {
+  color:#5B6E62 !important;
+}
+.service-workflow .workflow-ref { background:#D8E2DC !important; }
+.service-workflow :is(h1,h2,h3,h4,strong,b,label,.workflow-ledger-title small,
+  .workflow-ledger-title>b,.workflow-total b,.workflow-size-result strong) {
+  color:#24332A !important;
+}
+.service-workflow :is(.workflow-hero h1 em,.workflow-protocol-head>span,
+  .workflow-protocol-grid b,.workflow-person .workflow-person-badge,
+  .workflow-ledger-title small,.workflow-ledger-title>b,.workflow-total b,
+  .workflow-journey article>b) { color:#5B6E62 !important; }
+.service-workflow :is(p,small,.workflow-hero p,.workflow-step-heading p,
+  .workflow-choice p,.workflow-metal-grid small,.workflow-stone-grid small,
+  .workflow-person small,.workflow-size-result small,.workflow-date-grid small,
+  .workflow-upload small,.workflow-ledger dt,.workflow-ledger dd,
+  .workflow-total small,.workflow-trust,.workflow-contact) { color:#53635A !important; }
+.service-workflow :is(.workflow-bench,.workflow-metrics>div,.workflow-protocol,
+  .workflow-protocol-grid article,.workflow-section,.workflow-ledger-card,
+  .workflow-journey article,.workflow-contact,.workflow-total,.workflow-size-result,
+  .workflow-success) {
+  color:#24332A !important;
+  background:#fff !important;
+  border-color:#D8E2DC !important;
+  box-shadow:0 10px 28px rgba(36,51,42,.055) !important;
+}
+.service-workflow :is(.workflow-choice,.workflow-metal-grid button,.workflow-stone-grid button,
+  .workflow-person,.workflow-size-grid select,.workflow-input-grid input,
+  .workflow-section textarea,.workflow-date-grid button,.workflow-time-grid button,
+  .workflow-upload,.workflow-chips button) {
+  color:#3F5146 !important;
+  background:#F1F4F1 !important;
+  border-color:#D8E2DC !important;
+}
+.service-workflow :is(.workflow-choice,.workflow-metal-grid button,.workflow-stone-grid button,
+  .workflow-person,.workflow-date-grid button,.workflow-time-grid button,
+  .workflow-chips button):is(:hover,.is-selected) {
+  color:#24332A !important;
+  border-color:#5B6E62 !important;
+  background:#D8E2DC !important;
+}
+.service-workflow :is(.workflow-choice>i,.workflow-stone-grid button>i,
+  .workflow-metrics>div>i,.workflow-person>i,.workflow-size-result>i,.workflow-upload i,
+  .workflow-success i,.workflow-trust li:before) { color:#5B6E62 !important; }
+.service-workflow :is(.workflow-step-heading>span,.workflow-submit) {
+  color:#fff !important;
+  background:#5B6E62 !important;
+}
+.service-workflow .workflow-success { border-color:#9EAE9F !important; }
+.service-workflow :is(.workflow-size-grid label,.workflow-input-grid label) { color:#3F5146 !important; }
+.service-workflow :is(.workflow-ledger dl>div,.workflow-trust) { border-color:#D8E2DC !important; }
+.service-workflow .workflow-date-grid button.is-selected,
+.service-workflow .workflow-time-grid button.is-selected {
+  color:#fff !important;
+  background:#5B6E62 !important;
+  border-color:#5B6E62 !important;
+}
+.service-workflow .workflow-submit:disabled { color:#fff !important; background:#87968A !important; }
+.service-workflow .workflow-upload { border-color:#9EAE9F !important; }
+.service-workflow .workflow-size-grid select:focus,
+.service-workflow .workflow-input-grid input:focus,
+.service-workflow .workflow-section textarea:focus { border-color:#5B6E62 !important; }
+.service-workflow :is(.workflow-error,.workflow-slot-message.is-error) { color:#9C4D45 !important; }
+.service-workflow :is(a,.workflow-success a,.workflow-contact a) { color:#5B6E62 !important; }
+
+/* Palette variation: keep Platinum surfaces and forest ink, shift Sage accents to Blossom. */
+.home-services :is(.eyebrow,a,svg,.MuiSvgIcon-root),
+.home-service-card > div > a,.home-service-card > div > a span,
+.home-service-image > span,.home-service-card :is(svg,.MuiSvgIcon-root),
+.home-trust .trust-intro > .eyebrow,.home-trust .trust-intro h2 em,
+.home-trust .trust-icon,.home-trust .trust-icon :is(svg,.MuiSvgIcon-root) {
+  color:#A87567 !important;
+}
+.home-service-image > span {
+  background:rgba(243,228,223,.97) !important;
+  border-color:#E5CDC6 !important;
+}
+.home-service-card:hover { border-color:#E5CDC6 !important; }
+.home-trust .trust-icon {
+  background:#F3E4DF !important;
+  border-color:#E5CDC6 !important;
+}
+.home-trust .trust-grid article { border-bottom-color:#E5CDC6 !important; }
+.home-trust .button:not(.button-quiet) {
+  color:#fff !important;
+  background:#A87567 !important;
+  border-color:#A87567 !important;
+  box-shadow:0 8px 24px rgba(168,117,103,.2) !important;
+}
+
+.service-redesign :is(.service-eyebrow,.service-section-heading>a,.service-meta,
+  .service-photo-meta,.service-card-copy .text-link,.service-steps article>span,
+  .service-steps article>b,.service-estimate-card>.service-estimate-price,
+  .service-master-grid article>div>span,.service-master-grid label,
+  .service-faq-visual aside>b,.service-faq-list article>button span,
+  .service-closing .service-salon-location),
+.service-redesign .service-searchbar label span,
+.service-redesign .service-meta svg,
+.service-redesign .service-card-copy .text-link svg,
+.service-redesign .service-favorite svg,
+.service-redesign .service-salon-cta-icon { color:#A87567 !important; }
+.service-redesign .service-eyebrow i {
+  background:#BD8C7D !important;
+  box-shadow:0 0 10px rgba(189,140,125,.3) !important;
+}
+.service-redesign .service-hero h1 em { color:#A87567 !important; }
+.service-redesign :is(.service-searchbar,.service-trustbar,.service-tabs,
+  .service-card-redesign,.service-steps article,.service-estimator-inner,
+  .service-estimate-card,.service-master-grid article,.service-faq-visual aside,
+  .service-faq-list article,.service-closing) { border-color:#E5CDC6 !important; }
+.service-redesign :is(.service-photo-badge>span,.service-trustbar>div>span,
+  .service-favorite) {
+  color:#A87567 !important;
+  background:#F3E4DF !important;
+  border-color:#E5CDC6 !important;
+}
+.service-redesign .service-card-redesign .service-photo-meta {
+  color:#8E6257 !important;
+  background:rgba(243,228,223,.96) !important;
+  border-color:#E5CDC6 !important;
+}
+.service-redesign :is(.service-searchbar label,.service-searchbar select,.service-location,
+  .service-tabs button,.service-choice-row button,.service-speed button,
+  .service-diagnostic,.service-faq-list article>button,.service-closing button.ghost) {
+  border-color:#E5CDC6 !important;
+}
+.service-redesign :is(.service-searchbar>button,.service-closing button:first-of-type,
+  .service-estimate-card>button,.service-faq-visual aside>button,
+  .service-master-grid button,.service-salon-cta,
+  .service-card-redesign .service-card-copy .text-link,
+  .service-tabs button.active,.service-choice-row button.active,
+  .service-speed button.active,.service-choice-row.metals button.active) {
+  color:#fff !important;
+  background:#A87567 !important;
+  border-color:#A87567 !important;
+}
+.service-redesign :is(.service-searchbar>button,.service-closing button:first-of-type,
+  .service-estimate-card>button,.service-faq-visual aside>button,
+  .service-master-grid button,.service-salon-cta,
+  .service-card-redesign .service-card-copy .text-link,
+  .service-tabs button.active,.service-choice-row button.active,
+  .service-speed button.active,.service-choice-row.metals button.active):hover {
+  color:#fff !important;
+  background:#986858 !important;
+  border-color:#986858 !important;
+}
+.service-redesign .service-card-image .service-favorite.MuiIconButton-root {
+  color:#A87567 !important;
+  border-color:#E5CDC6 !important;
+}
+.service-redesign .entity-like-count { background:#A87567 !important; }
+
+.service-workflow {
+  --wf-gold:#A87567 !important;
+  --wf-line:#E5CDC6 !important;
+}
+.service-workflow :is(.workflow-kicker,.workflow-protocol-head small,
+  .workflow-lower>div:first-child>small,.workflow-breadcrumb b,.workflow-ref,
+  .workflow-hero h1 em,.workflow-protocol-head>span,.workflow-protocol-grid b,
+  .workflow-person .workflow-person-badge,.workflow-ledger-title small,
+  .workflow-ledger-title>b,.workflow-total b,.workflow-size-result strong,
+  .workflow-choice>i,.workflow-stone-grid button>i,.workflow-metrics>div>i,
+  .workflow-person>i,.workflow-size-result>i,.workflow-upload i,
+  .workflow-success i,.workflow-trust li:before,.workflow-success a,
+  .workflow-contact a) { color:#A87567 !important; }
+.service-workflow :is(.workflow-step-heading>span,.workflow-submit) {
+  color:#fff !important;
+  background:#A87567 !important;
+}
+.service-workflow :is(.workflow-ref,.workflow-choice.is-selected,
+  .workflow-stone-grid button.is-selected,.workflow-person.is-selected,
+  .workflow-date-grid button.is-selected,.workflow-time-grid button.is-selected,
+  .workflow-chips button.is-selected) {
+  color:#8E6257 !important;
+  background:#F3E4DF !important;
+  border-color:#BD8C7D !important;
+}
+.service-workflow :is(.workflow-choice,.workflow-metal-grid button,.workflow-stone-grid button,
+  .workflow-person,.workflow-date-grid button,.workflow-time-grid button,
+  .workflow-chips button):is(:hover,.is-selected) {
+  color:#8E6257 !important;
+  border-color:#BD8C7D !important;
+  background:#F3E4DF !important;
+}
+.service-workflow .workflow-date-grid button.is-selected,
+.service-workflow .workflow-time-grid button.is-selected {
+  color:#fff !important;
+  background:#A87567 !important;
+  border-color:#A87567 !important;
+}
+.service-workflow :is(.workflow-success,.workflow-upload) { border-color:#E5CDC6 !important; }
+.service-workflow :is(.workflow-size-grid select:focus,.workflow-input-grid input:focus,
+  .workflow-section textarea:focus) { border-color:#BD8C7D !important; }
+.service-workflow .workflow-submit:disabled { background:#C7A095 !important; }
+.service-redesign button,.service-workflow button,.service-catalog button,
+.service-estimator button,.service-masters button,.service-faq-section button,
+.home-services .button {
+  border-color:#5B6E62 !important;
+}
+.service-redesign button:not(.ghost),.service-workflow button:not(.ghost),
+.service-catalog button:not(.ghost),.service-estimator button:not(.ghost),
+.service-masters button:not(.ghost),.service-faq-section button:not(.ghost),
+.home-services .button-gold {
+  color:#fff !important;
+  background:#5B6E62 !important;
+}
+.service-redesign [class*="price"],.service-workflow [class*="price"],
+.service-catalog [class*="price"],.service-estimator [class*="price"],
+.service-masters [class*="price"],.home-services [class*="price"] {
+  color:#24332A !important;
+}
+.service-redesign [class*="selected"],.service-workflow [class*="selected"],
+.service-catalog [class*="selected"] {
+  border-color:#5B6E62 !important;
+  background-color:#EFF3F0 !important;
+}
+
+/* Clip FAQ question backgrounds to the rounded card border. */
+.service-redesign .service-faq-list article {
+  overflow: hidden !important;
+  border-radius: 14px !important;
+  isolation: isolate;
+}
+
+/* Footer */
+.footer-main,.footer-bottom { color: #e8e6e0; }
+
+@media (max-width: 760px) {
+  .hero-section { background: linear-gradient(160deg,#F7F7FA,#EEF2F9) !important; }
+}
+
+/* Collection page: carry the homepage's platinum, navy and blossom palette through the full shopping flow. */
+.marketplace-page {
+  --collection-ink: #1B2432;
+  --collection-navy: #384860;
+  --collection-muted: #596678;
+  --collection-surface: #fff;
+  --collection-canvas: #F7F7FA;
+  --collection-line: #E1E1E8;
+  --collection-blossom: #FDF1F1;
+  color: var(--collection-ink) !important;
+  background: linear-gradient(180deg, #F7F7FA 0%, #F8F8FA 68%, #F3F5F8 100%) !important;
+}
+.marketplace-page .marketplace-breadcrumb { color: #687588 !important; }
+.marketplace-page .marketplace-breadcrumb b { color: #BD8C7D !important; }
+.marketplace-page .marketplace-breadcrumb strong,
+.marketplace-page .marketplace-edition span,
+.marketplace-page .marketplace-edition i { color: var(--collection-navy) !important; }
+.marketplace-page .marketplace-edition span {
+  background: var(--collection-blossom) !important;
+  border: 1px solid #E8CCD7 !important;
+}
+.marketplace-page .marketplace-edition i { background: #BD8C7D !important; }
+.marketplace-page .marketplace-hero h1 {
+  color: var(--collection-ink) !important;
+  text-shadow: none !important;
+}
+.marketplace-page .marketplace-hero p { color: var(--collection-muted) !important; }
+.marketplace-page .marketplace-stats {
+  color: var(--collection-ink) !important;
+  background: rgba(255,255,255,.88) !important;
+  border: 1px solid var(--collection-line) !important;
+  box-shadow: 0 10px 28px rgba(56,72,96,.06) !important;
+}
+.marketplace-page .marketplace-stats small { color: var(--collection-muted) !important; }
+.marketplace-page .marketplace-stats strong,
+.marketplace-page .marketplace-stats div:last-child strong { color: var(--collection-navy) !important; }
+.marketplace-page .marketplace-stats > i { background: #E8CCD7 !important; }
+.marketplace-page .marketplace-category {
+  color: var(--collection-ink) !important;
+  background: var(--collection-surface) !important;
+  border: 1px solid var(--collection-line) !important;
+  box-shadow: 0 8px 24px rgba(35,40,50,.05) !important;
+}
+.marketplace-page .marketplace-category:hover,
+.marketplace-page .marketplace-category.active {
+  background: #fff !important;
+  border-color: #BD8C7D !important;
+  box-shadow: 0 14px 30px rgba(56,72,96,.11) !important;
+}
+.marketplace-page .marketplace-category-image { background: #F4F2F1 !important; }
+.marketplace-page .marketplace-category-image::after {
+  inset: auto 0 0 !important;
+  height: 34% !important;
+  background: linear-gradient(transparent, rgba(27,36,50,.28)) !important;
+}
+.marketplace-page .marketplace-category-image small {
+  color: var(--collection-navy) !important;
+  background: rgba(255,255,255,.94) !important;
+  border: 1px solid rgba(56,72,96,.15) !important;
+  font-weight: 700 !important;
+}
+.marketplace-page .marketplace-category-copy strong { color: var(--collection-ink) !important; }
+.marketplace-page .marketplace-category-copy small { color: var(--collection-muted) !important; }
+.marketplace-page .marketplace-category-copy b,
+.marketplace-page .marketplace-category:hover .marketplace-category-copy b,
+.marketplace-page .marketplace-category.active .marketplace-category-copy b { color: var(--collection-navy) !important; }
+.marketplace-page .marketplace-filter-panel,
+.marketplace-page .marketplace-results-toolbar,
+.marketplace-page .marketplace-pagination,
+.marketplace-page .marketplace-trust article,
+.marketplace-page .marketplace-empty {
+  color: var(--collection-ink) !important;
+  background: var(--collection-surface) !important;
+  border: 1px solid var(--collection-line) !important;
+  box-shadow: 0 10px 28px rgba(35,40,50,.055) !important;
+}
+.marketplace-page .marketplace-filter-panel { scrollbar-color: #D9C3A5 transparent; }
+.marketplace-page .marketplace-filter-panel::-webkit-scrollbar-thumb { background: #D9C3A5; }
+.marketplace-page .marketplace-filter-title h2 { color: var(--collection-ink) !important; }
+.marketplace-page .marketplace-filter-title h2 svg,
+.marketplace-page .marketplace-filter-title button:hover { color: var(--collection-navy) !important; }
+.marketplace-page .marketplace-filter-title button,
+.marketplace-page .marketplace-filter-label { color: #586579 !important; }
+.marketplace-page .marketplace-filter-search,
+.marketplace-page .marketplace-price-inputs input,
+.marketplace-page .marketplace-gem-filters button {
+  color: var(--collection-ink) !important;
+  background: #F7F7FA !important;
+  border-color: var(--collection-line) !important;
+}
+.marketplace-page .marketplace-filter-search:focus-within,
+.marketplace-page .marketplace-price-inputs input:focus { border-color: #BD8C7D !important; }
+.marketplace-page .marketplace-filter-search svg,
+.marketplace-page .marketplace-price-inputs label,
+.marketplace-page .marketplace-price-divider,
+.marketplace-page .marketplace-range-labels { color: #718095 !important; }
+.marketplace-page .marketplace-filter-search input { color: var(--collection-ink) !important; }
+.marketplace-page .marketplace-filter-search input::placeholder { color: #8993A1 !important; }
+.marketplace-page .marketplace-check-list label { color: #364256 !important; }
+.marketplace-page .marketplace-check-list label:hover { background: #F7F2F3 !important; }
+.marketplace-page .marketplace-check-list input { accent-color: #5B6E62 !important; }
+.marketplace-page .marketplace-check-list label > span:last-child.material-symbols-outlined { color: #5B6E62 !important; }
+.marketplace-page .marketplace-gem-filters button:hover,
+.marketplace-page .marketplace-gem-filters button.selected {
+  color: #384860 !important;
+  background: #FDF1F1 !important;
+  border-color: #E8CCD7 !important;
+}
+.marketplace-page .marketplace-apply-button,
+.marketplace-page .marketplace-empty button,
+.marketplace-page .marketplace-price-row button {
+  color: #fff !important;
+  background: linear-gradient(135deg, #384860, #66758A) !important;
+  box-shadow: 0 8px 20px rgba(56,72,96,.15) !important;
+}
+.marketplace-page .marketplace-apply-button:hover,
+.marketplace-page .marketplace-empty button:hover,
+.marketplace-page .marketplace-price-row button:hover { background: #2E3B50 !important; }
+.marketplace-page .marketplace-filter-note { color: #5B6E62 !important; }
+.marketplace-page .marketplace-results-summary strong { color: var(--collection-ink) !important; }
+.marketplace-page .marketplace-results-summary span {
+  color: #526457 !important;
+  background: #EFF3F0 !important;
+  border: 1px solid #D8E2DC !important;
+}
+.marketplace-page .marketplace-results-controls > label,
+.marketplace-page .marketplace-grid-toggle { color: #526075 !important; background: #F7F7FA !important; }
+.marketplace-page .marketplace-results-controls > label select { color: var(--collection-ink) !important; }
+.marketplace-page .marketplace-results-controls > label select option { color: var(--collection-ink); background: #fff; }
+.marketplace-page .marketplace-results-controls > label svg { color: var(--collection-navy) !important; }
+.marketplace-page .marketplace-grid-toggle button { color: #687588 !important; }
+.marketplace-page .marketplace-grid-toggle button.active { color: #384860 !important; background: #E9EDF3 !important; }
+.marketplace-page .product-card.marketplace-product-card {
+  color: var(--collection-ink) !important;
+  background: #fff !important;
+  border: 1px solid var(--collection-line) !important;
+  box-shadow: 0 10px 28px rgba(35,40,50,.055) !important;
+}
+.marketplace-page .product-card.marketplace-product-card:hover {
+  background: #fff !important;
+  border-color: #D7C2C4 !important;
+  box-shadow: 0 16px 34px rgba(56,72,96,.12) !important;
+}
+.marketplace-page .marketplace-product-card .product-media {
+  background: linear-gradient(145deg, #F8F8FA, #F2F4F7) !important;
+  border-bottom: 1px solid #E7E8ED !important;
+}
+.marketplace-page .marketplace-product-card .product-media img { object-fit: contain !important; }
+.marketplace-page .marketplace-product-card .product-badge,
+.marketplace-page .marketplace-purity {
+  color: #384860 !important;
+  background: rgba(255,255,255,.94) !important;
+  border: 1px solid rgba(56,72,96,.16) !important;
+}
+.marketplace-page .marketplace-purity svg { color: #5B6E62 !important; }
+.marketplace-page .marketplace-product-card .product-favorite.MuiIconButton-root {
+  color: #384860 !important;
+  background: rgba(255,255,255,.94) !important;
+  border: 1px solid #E1E1E8 !important;
+}
+.marketplace-page .marketplace-product-card .product-name { color: var(--collection-ink) !important; }
+.marketplace-page .marketplace-product-card .product-name:hover { color: #5B6E62 !important; }
+.marketplace-page .marketplace-product-card .product-seller { color: #596A60 !important; }
+.marketplace-page .marketplace-rating { color: #A87567 !important; }
+.marketplace-page .marketplace-rating small,
+.marketplace-page .marketplace-product-card .product-copy p,
+.marketplace-page .marketplace-price-row > span small { color: var(--collection-muted) !important; }
+.marketplace-page .marketplace-price-row strong { color: var(--collection-navy) !important; }
+.marketplace-page .marketplace-empty > .material-symbols-outlined { color: #A87567 !important; }
+.marketplace-page .marketplace-empty h2 { color: var(--collection-ink) !important; }
+.marketplace-page .marketplace-empty p,
+.marketplace-page .marketplace-pagination > span,
+.marketplace-page .marketplace-page-ellipsis { color: var(--collection-muted) !important; }
+.marketplace-page .marketplace-pagination button { color: #384860 !important; background: #F2F4F7 !important; }
+.marketplace-page .marketplace-pagination button.current { color: #fff !important; background: #384860 !important; }
+.marketplace-page .marketplace-pagination button:disabled { color: #A3ABB5 !important; }
+.marketplace-page .marketplace-trust { border-top-color: #E1E1E8 !important; }
+.marketplace-page .marketplace-trust article > span { color: #5B6E62 !important; background: #EFF3F0 !important; }
+.marketplace-page .marketplace-trust h3 { color: var(--collection-ink) !important; }
+.marketplace-page .marketplace-trust p { color: var(--collection-muted) !important; }
+
+@media (max-width: 760px) {
+  .marketplace-page .marketplace-stats { gap: 12px !important; padding: 11px 13px !important; }
+  .marketplace-page .marketplace-stats strong { font-size: 15px !important; }
+  .marketplace-page .marketplace-category { box-shadow: 0 5px 16px rgba(35,40,50,.05) !important; }
+  .marketplace-page .marketplace-hero h1 { color: #1B2432 !important; }
+}
+
+/* Service booking pages: remove legacy black panels and keep the Sage/Platinum look. */
+.service-workflow {
+  --wf-gold: #5B6E62 !important;
+  --wf-line: #D8E2DC !important;
+  color: #24332A !important;
+  background: #FAFBF9 !important;
+}
+.service-workflow :is(h1,h2,h3,h4,strong,b,label,.workflow-hero h1) { color: #24332A !important; }
+.service-workflow :is(p,small,.workflow-breadcrumb,.workflow-hero p,.workflow-step-heading p,
+  .workflow-choice p,.workflow-metal-grid small,.workflow-stone-grid small,.workflow-person small,
+  .workflow-size-result small,.workflow-date-grid small,.workflow-upload small,
+  .workflow-ledger dt,.workflow-ledger dd,.workflow-total small,.workflow-trust,
+  .workflow-contact,.workflow-bench small) { color: #53635A !important; }
+.service-workflow :is(.workflow-kicker,.workflow-protocol-head small,.workflow-lower>div:first-child>small,
+  .workflow-breadcrumb b,.workflow-ref,.workflow-ledger-title small,.workflow-ledger-title>b,
+  .workflow-total b,.workflow-size-result strong,.workflow-protocol-head>span,
+  .workflow-protocol-grid b,.workflow-person .workflow-person-badge,.workflow-journey article>b) {
+  color: #557365 !important;
+}
+.service-workflow .workflow-ref { background: #EAF0EA !important; }
+.service-workflow :is(.workflow-bench,.workflow-metrics>div,.workflow-protocol,
+  .workflow-protocol-grid article,.workflow-section,.workflow-ledger-card,.workflow-journey article,
+  .workflow-contact,.workflow-total,.workflow-size-result,.workflow-success) {
+  color: #24332A !important;
+  background: #FFFFFF !important;
+  border-color: #D8E2DC !important;
+  box-shadow: 0 10px 28px rgba(36,51,42,.055) !important;
+}
+.service-workflow :is(.workflow-choice,.workflow-metal-grid button,.workflow-stone-grid button,
+  .workflow-person,.workflow-size-grid select,.workflow-input-grid input,.workflow-section textarea,
+  .workflow-date-grid button,.workflow-time-grid button,.workflow-upload,.workflow-chips button) {
+  color: #3F5146 !important;
+  background: #F1F4F1 !important;
+  border-color: #D8E2DC !important;
+}
+.service-workflow :is(.workflow-choice,.workflow-person,.workflow-stone-grid button,
+  .workflow-date-grid button,.workflow-time-grid button,.workflow-chips button):is(:hover,.is-selected) {
+  color: #24332A !important;
+  border-color: #9EAE9F !important;
+  background: #EAF0EA !important;
+}
+.service-workflow :is(.workflow-step-heading>span,.workflow-submit) {
+  color: #FFFFFF !important;
+  background: #557365 !important;
+  border-color: #557365 !important;
+}
+.service-workflow .workflow-submit:hover { background: #465F51 !important; }
+.service-workflow .workflow-submit:disabled { color: #FFFFFF !important; background: #87968A !important; }
+.service-workflow :is(.workflow-hero h1 em,.workflow-protocol-head>span,
+  .workflow-protocol-grid b,.workflow-person>i,.workflow-size-result>i,.workflow-upload i,
+  .workflow-success i,.workflow-trust li:before,.workflow-journey article>b) { color: #557365 !important; }
+.service-workflow :is(.workflow-bench img,.workflow-person>img,.workflow-journey img) {
+  border: 1px solid #D8E2DC;
+  background: #EEF1EB;
+  filter: none;
+}
+.service-workflow .workflow-size-grid select:focus,
+.service-workflow .workflow-input-grid input:focus,
+.service-workflow .workflow-section textarea:focus { border-color: #7F9A88 !important; }
+.service-workflow :is(.workflow-date-grid button.is-selected,.workflow-time-grid button.is-selected) {
+  color: #FFFFFF !important;
+  background: #557365 !important;
+  border-color: #557365 !important;
+}
+.service-workflow :is(.workflow-date-grid button:disabled,.workflow-time-grid button:disabled) {
+  color: #879187 !important;
+  background: #F1F2EF !important;
+}
+.service-workflow .workflow-success { border-color: #9EAE9F !important; }
+.service-workflow .workflow-success a,
+.service-workflow .workflow-contact a { color: #557365 !important; }
+.service-workflow .workflow-error,
+.service-workflow .workflow-slot-message.is-error {
+  color: #8E514B !important;
+  background: #FBF1EF !important;
+  border-color: #E8C7C2 !important;
+}
+.service-redesign .service-photo-badge {
+  color: #293A33 !important;
+  background: rgba(255,253,250,.96) !important;
+  border-color: #D8E2DC !important;
+  box-shadow: 0 8px 24px rgba(36,51,42,.08);
+}
+.service-redesign .service-photo-badge :is(strong,small) { color: #293A33 !important; }
+
+/* Partner atelier directory and profiles follow the same Sage/Platinum palette. */
+.service-masters {
+  color: #24332A !important;
+  background: #F7F8F5 !important;
+}
+.service-masters .service-section-heading :is(h2,p) { color: #24332A !important; }
+.service-masters .service-section-heading p { color: #53635A !important; }
+.service-masters .service-section-heading > a,
+.service-master-grid article > div > span,
+.service-master-grid article label { color: #557365 !important; }
+.service-master-grid article {
+  color: #24332A !important;
+  background: #FFFFFF !important;
+  border: 1px solid #D8E2DC !important;
+  box-shadow: 0 12px 32px rgba(36,51,42,.07) !important;
+}
+.service-master-grid article > .service-master-image-link img {
+  filter: brightness(1.08) saturate(.9);
+}
+.service-master-grid article > div > span small,
+.service-master-grid article > div > small,
+.service-master-grid article p { color: #53635A !important; }
+.service-master-grid article h3 { color: #24332A !important; }
+.service-master-grid article > div > a { color: #557365 !important; }
+
+.atelier-page {
+  color: #24332A !important;
+  background: #F7F8F5 !important;
+}
+.atelier-page :is(h1,h2,h3,h4,b,strong) { color: #24332A; }
+.atelier-page :is(p,small,.atelier-breadcrumb,.atelier-muted,.atelier-state,
+  .atelier-master small,.atelier-master span,.atelier-trust-row span,
+  .atelier-section-heading p,.atelier-service-card p,.atelier-product-card p,
+  .atelier-review-head small,.atelier-location-card p,.atelier-chat-header span,
+  .atelier-chat-gate p,.atelier-chat-welcome,.atelier-conversation-list > p,
+  .atelier-conversation-list button small,.atelier-chat-footer,.atelier-attachment-list) {
+  color: #53635A !important;
+}
+.atelier-page .atelier-breadcrumb a { color: #557365 !important; }
+.atelier-page .atelier-breadcrumb b { color: #24332A !important; }
+.atelier-page :is(.atelier-hero,.atelier-trust-row,.atelier-section,
+  .atelier-location-card,.atelier-chat-card,.atelier-master,
+  .atelier-service-card,.atelier-product-card,.atelier-review-card,
+  .atelier-review-form,.atelier-state,.atelier-chat-header,
+  .atelier-chat-compose,.atelier-chat-footer,.atelier-conversation-list) {
+  color: #24332A !important;
+  background: #FFFFFF !important;
+  border-color: #D8E2DC !important;
+  box-shadow: 0 10px 28px rgba(36,51,42,.055);
+}
+.atelier-page .atelier-hero { background: linear-gradient(125deg,#FFFFFF,#F4F7F3) !important; }
+.atelier-page .atelier-hero-photo { background: #E9EEE9 !important; }
+.atelier-page .atelier-hero-photo:after { background: linear-gradient(transparent,rgba(25,40,31,.18)); }
+.atelier-page .atelier-live-tag {
+  color: #3F5A49 !important;
+  background: rgba(255,255,255,.94) !important;
+  border: 1px solid #D8E2DC;
+}
+.atelier-page .atelier-eyebrow,
+.atelier-page .atelier-count,
+.atelier-page .atelier-service-bottom > b,
+.atelier-page .atelier-product-card section > span,
+.atelier-page .atelier-product-card section > b,
+.atelier-page .atelier-review-head > strong,
+.atelier-page .atelier-location-card .atelier-hours { color: #557365 !important; }
+.atelier-page .atelier-tag-list span {
+  color: #405348 !important;
+  background: #F1F4F1 !important;
+  border-color: #D8E2DC !important;
+}
+.atelier-page .atelier-master { background: #F7F8F5 !important; }
+.atelier-page .atelier-master .atelier-verified { color: #557365 !important; }
+.atelier-page .atelier-trust-row > div { border-color: #D8E2DC !important; }
+.atelier-page .atelier-trust-row b { color: #557365 !important; }
+.atelier-page .atelier-service-card { background: #F9FAF8 !important; }
+.atelier-page .atelier-product-card > div { background: #EEF2EE !important; }
+.atelier-page .atelier-product-card:hover { border-color: #9EAE9F !important; }
+.atelier-page .atelier-avatar { color: #496153 !important; background: #EAF0EA !important; }
+.atelier-page .atelier-review-card > p { color: #405348 !important; }
+.atelier-page .atelier-button.gold {
+  color: #FFFFFF !important;
+  background: linear-gradient(125deg,#60796A,#465F51) !important;
+  border-color: #557365 !important;
+}
+.atelier-page .atelier-button.gold:hover { background: #3F584A !important; }
+.atelier-page .atelier-button.ghost,
+.atelier-page .atelier-button.liked {
+  color: #405348 !important;
+  background: #F1F4F1 !important;
+  border-color: #C9D6CC !important;
+}
+.atelier-page .atelier-button.liked { color: #8B5C58 !important; background: #FAF0EF !important; }
+.atelier-page .atelier-section-heading > a,
+.atelier-page .atelier-location-card > a,
+.atelier-page .atelier-chat-messages article a { color: #557365 !important; }
+.atelier-page .atelier-review-form label,
+.atelier-page .atelier-booking-modal label { color: #405348 !important; }
+.atelier-page :is(.atelier-review-form input,.atelier-review-form textarea,
+  .atelier-review-form select,.atelier-booking-modal input,
+  .atelier-booking-modal textarea,.atelier-booking-modal select,
+  .atelier-chat-compose > input) {
+  color: #24332A !important;
+  background: #F7F8F5 !important;
+  border-color: #D2DDD4 !important;
+}
+.atelier-page :is(.atelier-review-form input,.atelier-review-form textarea,
+  .atelier-review-form select,.atelier-booking-modal input,
+  .atelier-booking-modal textarea,.atelier-booking-modal select,
+  .atelier-chat-compose > input)::placeholder { color: #829087 !important; }
+.atelier-page .atelier-chat-card { overflow: hidden; }
+.atelier-page .atelier-chat-header { border-bottom-color: #D8E2DC !important; }
+.atelier-page .atelier-chat-header span.online { color: #557365 !important; }
+.atelier-page .atelier-chat-header span.offline { color: #98713A !important; }
+.atelier-page .atelier-chat-header .atelier-lock { color: #557365 !important; }
+.atelier-page .atelier-chat-messages { background: #F5F7F4 !important; }
+.atelier-page .atelier-chat-messages article { color: #33463A !important; background: #E8EEE9 !important; }
+.atelier-page .atelier-chat-messages article.mine { color: #FFFFFF !important; background: #60796A !important; }
+.atelier-page .atelier-chat-messages article small { color: #63766A !important; }
+.atelier-page .atelier-chat-messages article.mine small { color: #E8F0EA !important; }
+.atelier-page .atelier-chat-compose { border-top-color: #D8E2DC !important; }
+.atelier-page .atelier-chat-compose button,
+.atelier-page .atelier-attach { color: #FFFFFF !important; background: #557365 !important; }
+.atelier-page .atelier-chat-closed,
+.atelier-page .atelier-chat-notice {
+  color: #6D5833 !important;
+  background: #F7F2E8 !important;
+  border-color: #E8DDC7 !important;
+}
+.atelier-page .atelier-chat-closed span { color: #756A55 !important; }
+.atelier-page .atelier-conversation-list button { color: #33463A !important; }
+.atelier-page .atelier-conversation-list button.selected { background: #EAF0EA !important; border-color: #B8C8BC !important; }
+.atelier-page .atelier-conversation-list button i { color: #FFFFFF !important; background: #557365 !important; }
+.atelier-page .atelier-state.error,
+.atelier-page .atelier-form-error {
+  color: #8E514B !important;
+  background: #FBF1EF !important;
+  border: 1px solid #E8C7C2 !important;
+}
+.atelier-page .atelier-form-success { color: #476B53 !important; }
+.atelier-modal-backdrop { background: rgba(34,45,37,.36) !important; }
+.atelier-booking-modal {
+  color: #24332A !important;
+  background: #FFFFFF !important;
+  border-color: #B8C8BC !important;
+  box-shadow: 0 22px 70px rgba(36,51,42,.2) !important;
+}
+.atelier-booking-modal > p,.atelier-booking-modal > small { color: #53635A !important; }
+.atelier-modal-close { color: #405348 !important; background: #F1F4F1 !important; border-color: #D8E2DC !important; }
+
+/* Keep the salon reservation dialog above the sticky site header. */
+.salon-backdrop {
+  z-index: 1300 !important;
+  background: rgba(35,48,39,.48) !important;
+}
+.salon-modal {
+  color: #24332A !important;
+  background: #FFFFFF !important;
+  border-color: #B8C8BC !important;
+  box-shadow: 0 28px 90px rgba(36,51,42,.2) !important;
+}
+.salon-modal :is(h2,h3,strong,b,label) { color: #24332A !important; }
+.salon-modal :is(p,small) { color: #53635A !important; }
+.salon-modal-header {
+  background: linear-gradient(110deg,#F7F8F5,#EEF2EE) !important;
+  border-bottom-color: #D8E2DC !important;
+}
+.salon-modal-header > div:first-child > span,
+.salon-step-label { color: #557365 !important; }
+.salon-header-actions > span {
+  color: #52645A !important;
+  background: #EAF0EA !important;
+  border-color: #D8E2DC !important;
+}
+.salon-header-actions button {
+  color: #405348 !important;
+  background: #FFFFFF !important;
+  border-color: #D8E2DC !important;
+}
+.salon-modal-body { background: #FFFFFF !important; scrollbar-color: #AABBAE #F1F4F1 !important; }
+.salon-step-heading h3 small,.salon-section-title h3 small,
+.salon-step-heading > p,.salon-section-title > p { color: #65746B !important; }
+.salon-suite-card {
+  color: #24332A !important;
+  background: #FFFFFF !important;
+  border-color: #D8E2DC !important;
+}
+.salon-suite-card:hover { border-color: #9EAE9F !important; }
+.salon-suite-card.selected {
+  border-color: #557365 !important;
+  box-shadow: 0 0 0 2px rgba(85,115,101,.12),0 10px 24px rgba(36,51,42,.09) !important;
+}
+.salon-suite-card > img { filter: brightness(1.04) saturate(.92) !important; }
+.salon-suite-number,.salon-exclusive {
+  color: #405348 !important;
+  background: rgba(255,255,255,.94) !important;
+  border-color: #C9D6CC !important;
+}
+.salon-exclusive { color: #FFFFFF !important; background: #557365 !important; border-color: #557365 !important; }
+.salon-suite-select { color: #FFFFFF !important; background: rgba(255,255,255,.8) !important; border-color: #B8C8BC !important; }
+.salon-suite-card.selected .salon-suite-select { color: #FFFFFF !important; background: #557365 !important; border-color: #557365 !important; }
+.salon-suite-copy > small,.salon-suite-copy > span,.salon-suite-copy i { color: #53635A !important; }
+.salon-suite-copy b { color: #557365 !important; }
+.salon-modal :is(.salon-amenities,.salon-calendar-panel,.salon-time-panel,.salon-guest-panel) {
+  color: #24332A !important;
+  background: #F7F8F5 !important;
+  border-color: #D8E2DC !important;
+}
+.salon-amenity-grid > button {
+  color: #33463A !important;
+  background: #FFFFFF !important;
+  border-color: #D8E2DC !important;
+}
+.salon-amenity-grid > button.active { background: #EAF0EA !important; border-color: #9EAE9F !important; }
+.salon-amenity-grid > button > span { color: #557365 !important; background: #EAF0EA !important; }
+.salon-amenity-grid small { color: #65746B !important; }
+.salon-amenity-grid > button > b { color: #FFFFFF !important; border-color: #9EAE9F !important; }
+.salon-amenity-grid > button.active > b { background: #557365 !important; border-color: #557365 !important; }
+.salon-calendar-status,.salon-duration {
+  color: #557365 !important;
+  background: #EAF0EA !important;
+  border-color: #C9D6CC !important;
+}
+.salon-selected-date { color: #557365 !important; background: #FFFFFF !important; border-color: #C9D6CC !important; }
+.salon-selected-date span { color: #53635A !important; }
+.salon-selected-date b,.salon-time-panel .salon-section-title p strong { color: #557365 !important; background: #EAF0EA !important; }
+.salon-calendar-nav { color: #557365 !important; }
+.salon-calendar-days button {
+  color: #405348 !important;
+  background: #FFFFFF !important;
+  border-color: #E1E8E2 !important;
+}
+.salon-calendar-days button:hover { border-color: #9EAE9F !important; background: #F1F4F1 !important; }
+.salon-calendar-days button.selected { color: #FFFFFF !important; background: #557365 !important; border-color: #557365 !important; box-shadow: 0 5px 12px rgba(85,115,101,.18) !important; }
+.salon-month-controls button { color: #557365 !important; }
+.salon-time-panel .salon-section-title p { color: #65746B !important; }
+.salon-time-grid button { color: #33463A !important; background: #FFFFFF !important; border-color: #D8E2DC !important; }
+.salon-time-grid button.selected { color: #24332A !important; background: #EAF0EA !important; border-color: #7F9A88 !important; box-shadow: 0 5px 14px rgba(85,115,101,.12) !important; }
+.salon-time-grid small { color: #65746B !important; }
+.salon-assignee { background: #EAF0EA !important; }
+.salon-assignee > span { color: #FFFFFF !important; background: #557365 !important; }
+.salon-assignee p small { color: #65746B !important; }
+.salon-assignee > strong { color: #557365 !important; }
+.salon-guest-fields label { color: #405348 !important; }
+.salon-guest-fields input {
+  color: #24332A !important;
+  background: #FFFFFF !important;
+  border-color: #D2DDD4 !important;
+}
+.salon-guest-fields input:focus { border-color: #7F9A88 !important; box-shadow: 0 0 0 3px rgba(85,115,101,.12) !important; }
+.salon-guest-fields input::placeholder { color: #829087 !important; }
+.salon-valet { background: #FFFFFF !important; border-color: #D8E2DC !important; }
+.salon-valet input { accent-color: #557365 !important; }
+.salon-valet small { color: #65746B !important; }
+.salon-summary { background: #F1F4F1 !important; border-color: #C9D6CC !important; }
+.salon-summary h3 { color: #24332A !important; }
+.salon-summary p { color: #53635A !important; }
+.salon-summary-tags span { color: #405348 !important; background: #E2EBE4 !important; }
+.salon-summary-actions button { color: #405348 !important; background: #FFFFFF !important; border-color: #D2DDD4 !important; }
+.salon-summary-actions button[type="submit"] { color: #FFFFFF !important; background: linear-gradient(120deg,#60796A,#465F51) !important; }
+.salon-booking-error { color: #8E514B !important; }
+.salon-modal-footer { color: #65746B !important; background: #F1F4F1 !important; }
+.salon-confirmation-card { color: #24332A !important; }
+.salon-confirmation-icon { color: #FFFFFF !important; background: #557365 !important; }
+.salon-confirmation-eyebrow { color: #557365 !important; }
+.salon-confirmation-details > div { border-bottom-color: #D8E2DC !important; }
+.salon-confirmation-details dt { color: #65746B !important; }
+.salon-confirmation-details dd,.salon-confirmation-card > h2 { color: #24332A !important; }
+.salon-confirmation-details > div:first-child dd { color: #557365 !important; }
+.salon-confirmation-note { color: #53635A !important; }
+.salon-confirmation-return { color: #FFFFFF !important; background: #557365 !important; }
+
+/* Account, notifications and cart share the sapphire/platinum storefront palette. */
+.account-portal { color: #1B2432 !important; }
+.account-portal-heading .eyebrow,
+.account-panel-heading .eyebrow,
+.account-panel-eyebrow { color: #536783 !important; }
+.account-portal-heading h1,
+.account-profile-card > h2,
+.account-panel-heading h2,
+.account-order-piece h3,
+.account-empty h3,
+.account-message-heading h3,
+.account-order-modal h2,
+.account-messages-panel header h2 { color: #1B2432 !important; }
+.account-profile-card,
+.account-panel,
+.account-order-card,
+.account-saved-card,
+.account-messages-panel,
+.account-message-card,
+.salon-reservations-panel,
+.service-bookings-panel {
+  color: #1B2432 !important;
+  background: #FFFFFF !important;
+  border-color: #DFE5ED !important;
+  box-shadow: 0 12px 32px rgba(35, 48, 69, .07) !important;
+}
+.account-profile-card::before { background: linear-gradient(180deg, rgba(56,72,96,.08), transparent) !important; }
+.account-avatar-wrap { border-color: #C7A64E !important; background: radial-gradient(circle at 35% 30%, #EFF2F6, #FFFFFF 68%) !important; }
+.account-avatar-wrap > span { color: #384860 !important; }
+.account-avatar-wrap > i { border-color: #FFFFFF !important; }
+.account-avatar-upload { color: #FFFFFF !important; background: rgba(27,36,50,.72) !important; }
+.account-handle,
+.account-stats b,
+.account-contact-details > div > svg,
+.account-security svg,
+.account-active-gateway > svg,
+.account-seller-gateway > .material-symbols-outlined,
+.account-seller-gateway > svg,
+.account-order-price > b,
+.account-order-meta,
+.account-order-bottom svg,
+.account-progress-labels span.done,
+.account-message-heading > .material-symbols-outlined { color: #536783 !important; }
+.account-role-pill,
+.account-active-gateway,
+.account-seller-gateway,
+.account-admin-gateway {
+  color: #384860 !important;
+  background: #F2F5F8 !important;
+  border-color: #DCE3EC !important;
+}
+.account-role-pill { font-size: 10px !important; }
+.account-stats b span { color: #657286 !important; }
+.account-admin-gateway small,
+.account-seller-gateway small,
+.account-stats small,
+.account-contact-details small,
+.account-security > .eyebrow,
+.account-role-gateways > .eyebrow,
+.account-order-piece p,
+.account-order-bottom,
+.account-progress-labels span,
+.account-message-heading time,
+.account-messages-panel header p,
+.account-empty,
+.account-empty p { color: #657286 !important; }
+.account-stats,
+.account-contact-details,
+.account-security,
+.account-order-top,
+.account-order-progress,
+.account-order-bottom { border-color: #E4E8EE !important; }
+.account-stats > div,
+.account-security > div,
+.account-order-piece > img,
+.account-order-piece > span,
+.account-saved-image { color: #536783 !important; background: #F1F4F8 !important; }
+.account-contact-details b,
+.account-security span,
+.account-active-gateway,
+.account-seller-gateway,
+.account-message-card > p,
+.account-order-modal dd { color: #344255 !important; }
+.account-tabs { background: #FFFFFF !important; border-color: #DFE5ED !important; box-shadow: 0 6px 20px rgba(35,48,69,.05); }
+.account-tabs button { color: #536176 !important; }
+.account-tabs button.active { color: #FFFFFF !important; background: linear-gradient(110deg,#384860,#536783) !important; box-shadow: 0 4px 12px rgba(56,72,96,.18) !important; }
+.account-tabs button > i { color: #536783 !important; background: #EEF2F7 !important; }
+.account-tabs button.icon-only > .account-tab-unread { color: #FFFFFF !important; background: #384860 !important; border-color: #FFFFFF !important; }
+.account-panel-heading p,
+.account-form-footer > span,
+.account-order-piece p,
+.account-order-bottom,
+.account-saved-copy > span { color: #657286 !important; }
+.account-profile-form label { color: #39475A !important; }
+.account-profile-form input,
+.account-profile-form textarea,
+.salon-reservation-edit input {
+  color: #1B2432 !important;
+  background: #F8FAFC !important;
+  border-color: #D7DFE9 !important;
+  color-scheme: light !important;
+}
+.account-profile-form input::placeholder,
+.account-profile-form textarea::placeholder { color: #8895A7 !important; }
+.account-profile-form input:focus,
+.account-profile-form textarea:focus { border-color: #71839D !important; box-shadow: 0 0 0 3px rgba(56,72,96,.10) !important; }
+.account-profile-form input,
+.account-profile-form textarea,
+.account-profile-form label { font-size: 13px !important; }
+.account-stats small,
+.account-contact-details small,
+.account-security span,
+.account-security b,
+.account-active-gateway,
+.account-seller-gateway b,
+.account-seller-gateway small { font-size: 10px !important; }
+.account-contact-details b { font-size: 12px !important; }
+.account-order-meta,
+.account-order-piece p,
+.account-order-bottom,
+.account-progress-labels span,
+.account-saved-copy > span { font-size: 10px !important; }
+.account-order-piece h3,
+.account-saved-copy h3 { color: #1B2432 !important; }
+.account-order-price > b,
+.account-saved-copy > b { color: #384860 !important; }
+.account-status-pill { color: #536783 !important; border-color: #D5DEE9 !important; background: #F2F5F8 !important; }
+.account-status-pill.cancelled,
+.account-status-pill.failed,
+.account-feedback.error,
+.account-messages-state.error { color: #8D514D !important; border-color: #E7D5D2 !important; background: #FBF6F5 !important; }
+.account-feedback.success,
+.account-messages-state.success { color: #405D4F !important; border-color: #D4E1D8 !important; background: #F3F8F4 !important; }
+.account-order-progress { border-color: #E2E7EE !important; }
+.account-progress-track { background: #E7EBF1 !important; }
+.account-progress-track i { background: linear-gradient(90deg,#536783,#C7A64E) !important; }
+.account-order-bottom > button,
+.account-message-card > button,
+.account-saved-copy > button { color: #384860 !important; border-color: #D7DFE9 !important; background: #F6F8FA !important; }
+.account-saved-copy > a { color: #1B2432 !important; }
+.account-unsave { color: #FFFFFF !important; background: rgba(27,36,50,.78) !important; }
+.account-empty h3 { color: #1B2432 !important; }
+.account-order-modal { color: #1B2432 !important; background: #FFFFFF !important; border-color: #D7DFE9 !important; box-shadow: 0 24px 70px rgba(27,36,50,.20) !important; }
+.account-order-modal-close { color: #384860 !important; background: #F2F5F8 !important; border-color: #D7DFE9 !important; }
+.account-order-modal > .eyebrow,
+.account-order-modal-status { color: #536783 !important; }
+.account-order-modal dl,
+.account-order-modal dl > div { border-color: #E4E8EE !important; }
+.account-message-card.unread { border-color: #C7A64E !important; box-shadow: inset 3px 0 #C7A64E !important; }
+.account-message-heading > b,
+.account-message-card > button { color: #384860 !important; }
+.salon-reservations-panel :is(h2,h3,h4,dt,dd,label,p,small,b,strong,span) { color: #344255; }
+.salon-reservations-panel :is(h2,h3,h4) { color: #1B2432 !important; }
+.salon-reservation-receipt,
+.salon-reservation-edit { color: #344255 !important; background: #F7F9FB !important; border-color: #DFE5ED !important; }
+.salon-reservation-attachments a { color: #384860 !important; background: #F6F8FA !important; border-color: #D7DFE9 !important; }
+.salon-reservations-panel .salon-reservation-reschedule,
+.salon-reservations-panel .salon-reservation-save { color: #FFFFFF !important; background: #384860 !important; border-color: #384860 !important; }
+.salon-reservations-panel .salon-reservation-cancel,
+.salon-reservations-panel .salon-reservation-edit-cancel { color: #536176 !important; background: #FFFFFF !important; border-color: #D7DFE9 !important; }
+.salon-reservations-panel .salon-reservation-delete { color: #8D514D !important; background: #FBF6F5 !important; border-color: #E7D5D2 !important; }
+
+/* Notification unread/read states use clear navy and gold cues, never pink. */
+.header-actions .MuiBadge-badge { color: #FFFFFF !important; background: #384860 !important; }
+.notification-popover-paper.MuiPaper-root {
+  color: #1B2432 !important;
+  background: #FFFFFF !important;
+  border: 1px solid #DCE3EC !important;
+  border-radius: 14px !important;
+  box-shadow: 0 20px 60px rgba(35,40,50,.16) !important;
+}
+.notification-popover {
+  color: #1B2432 !important;
+  background: #FFFFFF !important;
+  border: 0 !important;
+}
+.notification-popover > header { border-bottom-color: #E4E8EE !important; }
+.notification-popover > header span,
+.notification-popover > header b { color: #536783 !important; }
+.notification-popover > header h2 { color: #1B2432 !important; }
+.notification-item { color: #1B2432 !important; border-bottom-color: #E8ECF1 !important; }
+.notification-item.unread,
+.notification-item.unread:hover { background: #F2F5F8 !important; }
+.notification-item.read,
+.notification-item.read:hover { background: #FFFFFF !important; }
+.notification-item strong,
+.notification-item.read strong { color: #1B2432 !important; }
+.notification-item small { color: #536176 !important; }
+.notification-item time,
+.notification-empty { color: #748196 !important; }
+.notification-item.unread .notification-mark { background: #C7A64E !important; box-shadow: 0 0 0 3px rgba(199,166,78,.16) !important; }
+.notification-item.read .notification-mark { background: #B8C2D0 !important; }
+.notification-status { color: #748196 !important; border-color: #DCE3EC !important; }
+.notification-item.unread .notification-status { color: #384860 !important; border-color: #C7A64E !important; background: #FBF8EF !important; }
+
+/* Shopping bag and its confirmation use the same readable light surfaces. */
+.page-intro.cart-page-intro {
+  color: #1B2432 !important;
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(199,166,78,.12), transparent 42%),
+    linear-gradient(110deg,#F2F5F8,#F7F7FA 72%) !important;
+  border-bottom-color: #DCE3EC !important;
+}
+.cart-page-intro .eyebrow { color: #536783 !important; }
+.cart-page-intro .eyebrow > span { background: #C7A64E !important; }
+.cart-page-intro h1 { color: #1B2432 !important; }
+.cart-page-intro p { color: #536176 !important; }
+.cart-page-intro .page-intro-bottom { color: #748196 !important; }
+.cart-page-intro .page-intro-bottom span:last-child { background: linear-gradient(90deg,#C7A64E,rgba(199,166,78,0)) !important; }
+.cart-layout { color: #1B2432 !important; }
+.cart-title-row { color: #536783 !important; border-bottom-color: #DCE3EC !important; }
+.cart-title-row .cart-title-actions > span,
+.cart-quantity-label,
+.secure-note { color: #657286 !important; }
+.cart-clear-button { color: #536783 !important; }
+.cart-line { border-bottom-color: #E1E6ED !important; }
+.cart-line-copy > span { color: #748196 !important; }
+.cart-line-copy h2 { color: #1B2432 !important; }
+.cart-quantity-button { color: #384860 !important; background: #FFFFFF !important; border-color: #C7D1DF !important; }
+.cart-quantity-button:hover { color: #1B2432 !important; border-color: #C7A64E !important; }
+.cart-quantity-value { color: #1B2432 !important; }
+.cart-line-price { color: #384860 !important; }
+.cart-line-remove { color: #748196 !important; }
+.checkout-panel.cart-summary-panel { color: #1B2432 !important; background: #FFFFFF !important; border-color: #DCE3EC !important; box-shadow: 0 12px 32px rgba(35,48,69,.07) !important; }
+.checkout-panel.cart-summary-panel h2 { color: #1B2432 !important; }
+.checkout-panel.cart-summary-panel > p { color: #657286 !important; }
+.cart-summary-panel .checkout-total { color: #536176 !important; border-top-color: #E1E6ED !important; }
+.cart-summary-panel .checkout-total strong { color: #384860 !important; }
+.cart-summary-panel .secure-note { color: #657286 !important; }
+.cart-confirm-backdrop { background: rgba(27,36,50,.38) !important; }
+.cart-confirm-dialog { color: #1B2432 !important; background: #FFFFFF !important; border-color: #DCE3EC !important; box-shadow: 0 24px 80px rgba(27,36,50,.22) !important; }
+.cart-confirm-dialog h2 { color: #1B2432 !important; }
+.cart-confirm-dialog p { color: #657286 !important; }
+.cart-confirm-cancel { color: #536176 !important; background: #FFFFFF !important; border-color: #D7DFE9 !important; }
+.cart-confirm-clear { color: #FFFFFF !important; background: #384860 !important; border-color: #384860 !important; }
+.cart-empty { color: #1B2432 !important; }
+.cart-empty :is(h2,h3,p,span) { color: #1B2432 !important; }
+.cart-empty p { color: #657286 !important; }
+

@@ -57,6 +57,7 @@ export default function CartPage() {
   return (
     <SiteLayout title="Shopping bag | HaDiJaM">
       <PageIntro
+        className="cart-page-intro"
         eyebrow="YOUR PRIVATE SELECTION"
         title="A piece worth keeping."
         description="Your selected pieces are prepared with care and delivered with complete discretion."

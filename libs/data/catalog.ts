@@ -48,8 +48,7 @@ export const featuredProducts: Product[] = [
     title: "Imperial Solitaire Ring",
     subtitle: "18K yellow gold · brilliant cut",
     price: 48900000,
-    image:
-      "/images/stitch/catalog/hadijam-katalog-marketplace-desktop-exquisite-solitaire-brilliant-cut-diamond-ring-in-18k-warm-yellow-gold-s-054.jpg",
+    image: "/images/products/rings/ring-no-01.jpg",
     category: "ring",
     badge: "Certified",
     seller: "Kang & Sons Atelier",

@@ -2,13 +2,15 @@ export default function PageIntro({
   eyebrow,
   title,
   description,
+  className = "",
 }: {
   eyebrow: string;
   title: string;
   description: string;
+  className?: string;
 }) {
   return (
-    <section className="page-intro">
+    <section className={`page-intro ${className}`.trim()}>
       <div className="shell">
         <div className="eyebrow">
           <span />

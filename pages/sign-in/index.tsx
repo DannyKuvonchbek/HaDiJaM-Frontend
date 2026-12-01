@@ -191,60 +191,53 @@ export default function SignInPage() {
             </span>
           </div>
           <div className="eyebrow">
-            <span /> BESPOKE PRIVATE SALON VAULT
+            <span /> SAPPHIRE EDITION · PRIVATE ATELIER
           </div>
           <h1>
-            Where High Jewelry
+            Jewelry, with
             <br />
-            Meets{" "}
-            <em>
-              Uncompromising
-              <br />
-              Trust.
-            </em>
+            <em>Meaning &amp; Care.</em>
           </h1>
           <p>
-            Join an exclusive circle of collectors and master ateliers, with
-            sovereign hallmarked treasures and personal care.
+            Explore fine jewelry, book an atelier service, or connect with our
+            team for personal guidance.
           </p>
           <article className="auth-seal-card">
             <img
-              src="/images/stitch/account/hadijam-sign-in-sign-up-ro-yxatdan-o-tish-va-kirish-sovereign-official-gold-metrological-assay-seal-coin-stamped-with-luxury-102.jpg"
-              alt="Gold assay seal from the HaDiJaM Stitch design"
+              src="/images/auth/sapphire-private-atelier.png"
+              alt="Sapphire ring on blue velvet"
             />
             <div>
-              <span className="eyebrow">✺ STATE METROLOGY GUARANTEED</span>
-              <h2>Assay Office &amp; GIA Escrow Vault</h2>
+              <span className="eyebrow">✧ CRAFT &amp; CARE</span>
+              <h2>Your Private Jewelry Atelier</h2>
               <p>
-                Every gold, carat and gem independently appraised and recorded
-                on the sovereign ledger.
+                Discover meaningful pieces and get thoughtful support from our
+                team.
               </p>
             </div>
           </article>
           <div className="auth-trust-row">
             <div>
               <b>✧</b>
-              <strong>100% CERTIFIED</strong>
-              <span>State Proba Assay</span>
+              <strong>CURATED</strong>
+              <span>Fine jewelry</span>
             </div>
             <div>
               <b>♙</b>
-              <strong>BANK ESCROW</strong>
-              <span>Zero-Risk Transit</span>
+              <strong>ATELIER</strong>
+              <span>Personal service</span>
             </div>
             <div>
               <b>↗</b>
-              <strong>VIP CONCIERGE</strong>
-              <span>Private Salon View</span>
+              <strong>PRIVATE</strong>
+              <span>Client support</span>
             </div>
           </div>
           <div className="auth-story-foot">
             <span>
-              ◉ &nbsp;Curated by HaDiJaM Council
-              <br />
-              &nbsp;&nbsp;&nbsp;&nbsp; Geneva · Tashkent · Seoul
+              ◉ &nbsp;HaDiJaM · Fine Jewelry &amp; Atelier
             </span>
-            <b>MAISON SÉCURISÉ</b>
+            <b>TASHKENT · SEOUL</b>
           </div>
         </aside>
 

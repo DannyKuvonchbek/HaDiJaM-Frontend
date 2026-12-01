@@ -12,13 +12,15 @@ type Workflow = "custom" | "appraisal" | "resizing";
 type Option = { title: string; detail: string; icon: string; color?: string };
 
 const asset = "/images/stitch/services/";
+const editorial = "/images/services/editorial/";
 const image = {
-  cad: `${asset}hadijam-services-live-calculator-photo-uploaded-state-digital-3d-cad-rendered-jewelry-blueprint-alongside-an-actual-carved-jew-089.jpg`,
+  cad: `${editorial}custom-atelier-design.jpg`,
   craft: `${asset}hadijam-service-booking-vault-logistics-desktop-modal-close-up-shot-of-antique-uzbek-filigree-goldsmith-workstation-with-preci-085.jpg`,
   master: `${asset}hadijam-services-live-calculator-photo-uploaded-state-distinguished-senior-master-goldsmith-portrait-with-round-spectacles-and-094.jpg`,
   gemologist: `${asset}hadijam-services-live-calculator-photo-uploaded-state-licensed-gia-certified-gemologist-utilizing-an-electronic-refractometer--091.jpg`,
+  appraisal: `${editorial}gemological-appraisal.jpg`,
   lab: `${asset}hadijam-services-live-calculator-photo-uploaded-state-professional-female-gia-graduate-gemologist-in-dark-sleek-lab-coat-analy-095.jpg`,
-  bench: `${asset}hadijam-services-live-calculator-photo-uploaded-state-ring-resizing-mandrel-and-gold-calibration-gauges-on-a-dark-oak-jeweler--092.jpg`,
+  bench: `${editorial}ring-resizing.jpg`,
 };
 
 const workflows: Record<Workflow, {
@@ -36,7 +38,7 @@ const workflows: Record<Workflow, {
     ],
   },
   appraisal: {
-    slug: "gemological-appraisal", title: "Gemological Appraisal &", accent: "Diamond Grading", service: "Certified Gemological Appraisal", reference: "HDJ-APR-042", suiteId: "gemological-appraisal-lab", fee: 80, duration: "2–4 Hours", metric: "0.001ct Raman", metricCaption: "Precision Benchmark", hero: image.gemologist,
+    slug: "gemological-appraisal", title: "Gemological Appraisal &", accent: "Diamond Grading", service: "Certified Gemological Appraisal", reference: "HDJ-APR-042", suiteId: "gemological-appraisal-lab", fee: 80, duration: "2–4 Hours", metric: "0.001ct Raman", metricCaption: "Precision Benchmark", hero: image.appraisal,
     times: ["10:00", "11:30", "14:00", "15:30", "17:00"], stepTitle: "Select Gemstone Type & Cut Profile", intro: "Independent laboratory gemological assessment with spectrometry, color and clarity grading, and a certified replacement valuation.", peopleTitle: "Select Chief Gemologist & Appraiser",
     people: [
       { title: "Dr. David C. Vance, FGA", detail: "FGA Fellow · Diamond spectroscopy & origin · 24 years", icon: "science", image: image.gemologist, badge: "Senior Fellow" },

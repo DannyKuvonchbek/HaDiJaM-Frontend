@@ -1,16 +1,16 @@
 /** HaDiJaM design tokens shared across desktop and mobile styles. */
 $font-playfair: "Playfair Display", Georgia, serif;
 $font-jakarta: "DM Sans", Arial, sans-serif;
-$color-obsidian: #0b0b0b;
-$color-canvas: #131313;
-$color-surface: #1c1b1b;
-$color-gold: #d4af37;
-$color-champagne: #e5c158;
-$color-silk: #f3e5ab;
-$color-muted: #bdb8af;
+$color-obsidian: #1b2432;
+$color-canvas: #f7f7fa;
+$color-surface: #ffffff;
+$color-gold: #384860;
+$color-champagne: #d9c3a5;
+$color-silk: #e8ccd7;
+$color-muted: #505d6d;
 
 :root {
-	color-scheme: dark;
+	color-scheme: light;
 	--font-playfair: "Playfair Display";
 	--font-jakarta: "DM Sans";
 	--obsidian: #{$color-obsidian};
@@ -20,5 +20,5 @@ $color-muted: #bdb8af;
 	--champagne: #{$color-champagne};
 	--silk: #{$color-silk};
 	--muted: #{$color-muted};
-	--line: rgba(212, 175, 55, 0.2);
+	--line: rgba(56, 72, 96, 0.16);
 }

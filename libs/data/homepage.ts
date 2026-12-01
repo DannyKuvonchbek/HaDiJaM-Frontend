@@ -1,11 +1,11 @@
 import type { ProductCategory } from '@/libs/types/product';
 
 export const homeCategories: { label: string; detail: string; image: string; value: ProductCategory }[] = [
-	{ label: 'Rings', detail: 'Solitaire & Bands', image: '/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-diamond-and-gold-rings-016.jpg', value: 'ring' },
-	{ label: 'Earrings', detail: 'Hoops, Studs & Drops', image: '/images/products/earrings/unsplash-gold-earrings-02.jpg', value: 'earring' },
-	{ label: 'Bracelets', detail: 'Cuffs & Tennis Lines', image: '/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-bangles-and-bracelets-018.jpg', value: 'bracelet' },
-	{ label: 'Chains', detail: 'Cuban & Figaro Links', image: '/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-pure-gold-chains-019.jpg', value: 'chain' },
-	{ label: 'Timepieces', detail: 'Rare Chronometers', image: '/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-haute-horlogerie-gold-watches-020.jpg', value: 'watch' },
+	{ label: 'Rings', detail: 'Solitaire & Bands', image: '/images/home/cards/category-rings.jpg', value: 'ring' },
+	{ label: 'Earrings', detail: 'Hoops, Studs & Drops', image: '/images/home/cards/category-earrings.jpg', value: 'earring' },
+	{ label: 'Bracelets', detail: 'Cuffs & Tennis Lines', image: '/images/home/cards/category-bracelets.jpg', value: 'bracelet' },
+	{ label: 'Chains', detail: 'Cuban & Figaro Links', image: '/images/home/cards/category-chains.jpg', value: 'chain' },
+	{ label: 'Timepieces', detail: 'Rare Chronometers', image: '/images/home/cards/category-timepieces.jpg', value: 'watch' },
 ];
 
 export const homeProductFilters: { label: string; value: 'all' | ProductCategory }[] = [
@@ -13,10 +13,10 @@ export const homeProductFilters: { label: string; value: 'all' | ProductCategory
 ];
 
 export const homeServices = [
-	{ title: 'Jewelry Repair', description: 'Meticulous restoration for your most valuable family heirlooms and collectibles.', image: '/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-jewelry-repair-and-restoration-026.jpg' },
-	{ title: 'Custom Design', description: 'Turn your vision into a unique piece with our master jewelers.', image: '/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-custom-jewelry-design-and-3d-atelier-027.jpg' },
-	{ title: 'Cleaning & Polishing', description: 'Restore the brilliance of treasured gold and gemstone pieces.', image: '/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-ultrasonic-cleaning-and-rhodium-polish-028.jpg' },
-	{ title: 'Certified Appraisal', description: 'Professional valuation from independent gemological specialists.', image: '/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-gemological-appraisal-and-valuation-029.jpg' },
+	{ title: 'Jewelry Repair', description: 'Meticulous restoration for your most valuable family heirlooms and collectibles.', image: '/images/home/cards/service-repair.jpg' },
+	{ title: 'Custom Design', description: 'Turn your vision into a unique piece with our master jewelers.', image: '/images/home/cards/service-custom-design.jpg' },
+	{ title: 'Cleaning & Polishing', description: 'Restore the brilliance of treasured gold and gemstone pieces.', image: '/images/home/cards/service-cleaning.jpg' },
+	{ title: 'Certified Appraisal', description: 'Professional valuation from independent gemological specialists.', image: '/images/home/cards/service-appraisal.jpg' },
 ];
 
 export const collectorReviews = [

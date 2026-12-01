@@ -73,7 +73,7 @@ export default function HeroSection() {
           >
             <div className="hero-art-frame">
               <img
-                src="/images/stitch/home/hadijam-bosh-sahifa-desktop-homepage-hadijam-fine-jewelry-collection-015.jpg"
+                src="/images/home/hero-midnight-sapphire-morganite-wide.png"
                 alt={t("HaDiJaM fine jewelry collection")}
               />
             </div>

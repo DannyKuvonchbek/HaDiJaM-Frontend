@@ -10,6 +10,7 @@ import FavoriteBorderRoundedIcon from '@mui/icons-material/FavoriteBorderRounded
 import ShoppingBagOutlinedIcon from '@mui/icons-material/ShoppingBagOutlined';
 import PersonOutlineRoundedIcon from '@mui/icons-material/PersonOutlineRounded';
 import AccountCircleRoundedIcon from '@mui/icons-material/AccountCircleRounded';
+import NotificationsNoneOutlinedIcon from '@mui/icons-material/NotificationsNoneOutlined';
 import MenuRoundedIcon from '@mui/icons-material/MenuRounded';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import { readCart } from '@/libs/cart';
@@ -22,6 +23,7 @@ import NotificationBell from '@/libs/components/notifications/NotificationBell';
 const links = [
 	['Collections', '/catalog'],
 	['Services', '/services'],
+	['Schedule Visit', '/services?visit=gangnam'],
 	['About Us', '/about'],
 	['Contact', '/contact'],
 ] as const;
@@ -101,7 +103,12 @@ export default function SiteHeader() {
 					<img src="/images/stitch/brand/diamond-mark.png" alt="" /><span className="brand-wordmark"><strong>HaDiJaM</strong><small>HAUTE JOAILLERIE</small></span>
 				</Link>
 				<nav className="desktop-nav" aria-label="Main navigation">
-					{navLinks.map(([label, href]) => <Link key={href} href={href} className={router.pathname === href ? 'active' : undefined} aria-current={router.pathname === href ? 'page' : undefined}>{t(label)}</Link>)}
+					{navLinks.map(([label, href]) => {
+						const active = href === '/services?visit=gangnam'
+							? router.pathname === '/services' && router.query.visit === 'gangnam'
+							: router.pathname === href && !(href === '/services' && router.query.visit === 'gangnam');
+						return <Link key={href} href={href} className={active ? 'active' : undefined} aria-current={active ? 'page' : undefined}>{t(label)}</Link>;
+					})}
 				</nav>
 				<div className="header-actions">
                     {!isAuthenticated && <div className="mobile-auth-actions"><Link href="/sign-in?mode=signin">{t('Log in')}</Link><Link href="/sign-in?mode=signup" className="mobile-signup-link">{t('Sign up')}</Link></div>}
@@ -113,9 +120,20 @@ export default function SiteHeader() {
 						<MenuItem selected={locale === 'ru'} onClick={() => { setLocale('ru'); setLanguage(null); }}>Русский</MenuItem>
 					</Menu>
 					<IconButton aria-label={t('Search')} className="header-search-button" onClick={() => setSearchOpen(true)}><SearchRoundedIcon /></IconButton>
-					<NotificationBell enabled={isAuthenticated} memberId={memberId} />
-					{isAuthenticated && <IconButton component={Link} href="/my-page?tab=saved" aria-label="Saved pieces"><Badge badgeContent={0} color="primary"><FavoriteBorderRoundedIcon /></Badge></IconButton>}
-					{isAuthenticated && <IconButton aria-label="Shopping bag" component={Link} href="/cart"><Badge badgeContent={cartCount} color="primary"><ShoppingBagOutlinedIcon /></Badge></IconButton>}
+					{isAuthenticated
+						? <NotificationBell enabled memberId={memberId} />
+						: <IconButton component={Link} href="/sign-in?mode=signin&next=%2Fmy-page%3Ftab%3Dnotifications" aria-label={t('Notifications')} title={t('Sign in to view notifications')}><NotificationsNoneOutlinedIcon /></IconButton>}
+					<IconButton
+						component={Link}
+						href={isAuthenticated ? "/my-page?tab=saved" : "/sign-in?mode=signin&next=%2Fmy-page%3Ftab%3Dsaved"}
+						aria-label={t('Saved pieces')}
+						title={isAuthenticated ? t('Saved pieces') : t('Sign in to save pieces')}
+					>
+						<Badge badgeContent={0} color="primary"><FavoriteBorderRoundedIcon /></Badge>
+					</IconButton>
+					<IconButton aria-label={t('Shopping bag')} title={t('Shopping bag')} component={Link} href="/cart">
+						<Badge badgeContent={cartCount} color="primary"><ShoppingBagOutlinedIcon /></Badge>
+					</IconButton>
 					{isAuthenticated ? <>
 						<IconButton className="account-link account-link-authenticated" aria-label={t('My Account')} title={t('Signed in')} onClick={(event) => setAccountMenu(event.currentTarget)}>
 							{memberImage ? <img className="account-link-avatar" src={/^(https?:)?\/\//.test(memberImage) ? memberImage : `${accountApiBase.replace(/\/$/, '')}/${memberImage.replace(/^\//, '')}`} alt="" /> : <PersonOutlineRoundedIcon />}
@@ -130,7 +148,12 @@ export default function SiteHeader() {
 					</> : <IconButton component={Link} href="/sign-in?mode=signin" className="account-link" aria-label={t('Sign in or create an account')} title={t('Sign in or create an account')}><PersonOutlineRoundedIcon /></IconButton>}
 				</div>
 			</div>
-			{mobileOpen && <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">{!isAuthenticated && <div className="mobile-nav-auth"><Link href="/sign-in?mode=signin" onClick={() => setMobileOpen(false)}>{t('Log in')}<span>↗</span></Link><Link href="/sign-in?mode=signup" onClick={() => setMobileOpen(false)}>{t('Sign up')}<span>↗</span></Link></div>}{navLinks.map(([label, href]) => <Link key={href} href={href} onClick={() => setMobileOpen(false)}>{t(label)}<span>↗</span></Link>)}<button type="button" onClick={() => { setMobileOpen(false); setSearchOpen(true); }}>{t('Search')}<span>⌕</span></button><label className="mobile-language-picker">{t('Language')}<select aria-label={t('Language')} value={locale} onChange={(event) => setLocale(event.target.value as Locale)}><option value="en">English</option><option value="uz">O‘zbekcha</option><option value="ko">한국어</option><option value="ru">Русский</option></select></label>{isAuthenticated && <button type="button" onClick={logout}>{t('Log out')}<span>↗</span></button>}</nav>}
+			{mobileOpen && <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">{!isAuthenticated && <div className="mobile-nav-auth"><Link href="/sign-in?mode=signin" onClick={() => setMobileOpen(false)}>{t('Log in')}<span>↗</span></Link><Link href="/sign-in?mode=signup" onClick={() => setMobileOpen(false)}>{t('Sign up')}<span>↗</span></Link></div>}{navLinks.map(([label, href]) => {
+					const active = href === '/services?visit=gangnam'
+						? router.pathname === '/services' && router.query.visit === 'gangnam'
+						: router.pathname === href && !(href === '/services' && router.query.visit === 'gangnam');
+					return <Link key={href} href={href} className={active ? 'active' : undefined} aria-current={active ? 'page' : undefined} onClick={() => setMobileOpen(false)}>{t(label)}<span>↗</span></Link>;
+				})}<button type="button" onClick={() => { setMobileOpen(false); setSearchOpen(true); }}>{t('Search')}<span>⌕</span></button><label className="mobile-language-picker">{t('Language')}<select aria-label={t('Language')} value={locale} onChange={(event) => setLocale(event.target.value as Locale)}><option value="en">English</option><option value="uz">O‘zbekcha</option><option value="ko">한국어</option><option value="ru">Русский</option></select></label>{isAuthenticated && <button type="button" onClick={logout}>{t('Log out')}<span>↗</span></button>}</nav>}
 			<HeaderSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
 		</header>
 	);

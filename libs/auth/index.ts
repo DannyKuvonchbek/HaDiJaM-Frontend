@@ -7,6 +7,12 @@ const api = () => (process.env.NEXT_PUBLIC_API_BASE_URL ?? 'http://localhost:199
 const authKeys = ['accessToken', 'memberNick', 'memberType', 'memberImage', 'login', 'logout'];
 const emit = () => window.dispatchEvent(new Event('hadijam:auth-updated'));
 const changed = () => window.dispatchEvent(new Event('hadijam:token-updated'));
+// getRandomValues also works on HTTP origins where randomUUID is unavailable.
+function coordinationId(): string {
+  if (typeof globalThis.crypto.randomUUID === 'function') return globalThis.crypto.randomUUID();
+  const bytes = globalThis.crypto.getRandomValues(new Uint8Array(16));
+  return Array.from(bytes, byte => byte.toString(16).padStart(2, '0')).join('');
+}
 function expires(value: string): number { try { return JSON.parse(atob(value.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).exp * 1000; } catch { return 0; } }
 export function getAccessToken(): string { return token; }
 export function getSessionMember(): SessionMember | null { return member; }
@@ -30,7 +36,7 @@ function clear(broadcast = true) {
   authKeys.forEach(key => localStorage.removeItem(key));
   for (let i = sessionStorage.length - 1; i >= 0; i--) { const key = sessionStorage.key(i); if (key?.startsWith('seller-application-draft:')) sessionStorage.removeItem(key); }
   emit(); changed(); window.dispatchEvent(new Event('hadijam:session-identity-changed'));
-  if (broadcast) { channel?.postMessage({ type: 'logout' }); localStorage.setItem('hadijam:session-logout', crypto.randomUUID()); }
+  if (broadcast) { channel?.postMessage({ type: 'logout' }); localStorage.setItem('hadijam:session-logout', coordinationId()); }
 }
 // Web Locks serialize cookies across tabs; fallback leases contain no credentials.
 let lockDb: Promise<IDBDatabase> | undefined;
@@ -39,7 +45,7 @@ function db(): Promise<IDBDatabase> {
 }
 export async function withAuthCookieLock<T>(work: () => Promise<T>): Promise<T> {
   if (navigator.locks) return navigator.locks.request('hadijam-session-cookie', work);
-  const database=await db(), owner=crypto.randomUUID();
+  const database=await db(), owner=coordinationId();
   const tryAcquire = () => new Promise<boolean>((resolve,reject) => {
     const tx=database.transaction('locks','readwrite'), store=tx.objectStore('locks'); let acquired=false;
     const req=store.get('refresh'); req.onsuccess=()=>{ if (!req.result || req.result.until < Date.now()) {store.put({owner,until:Date.now()+30000},'refresh'); acquired=true;} };

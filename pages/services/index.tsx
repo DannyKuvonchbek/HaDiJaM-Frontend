@@ -1,7 +1,8 @@
 import { atelierBookingRules } from '@/libs/utils/serviceBookingRules';
 import { authValue } from "@/libs/auth";
 import Link from "next/link";
-import { useState } from "react";
+import { useRouter } from "next/router";
+import { useEffect, useState } from "react";
 import { useMutation, useQuery } from "@apollo/client";
 import ArrowForwardRoundedIcon from "@mui/icons-material/ArrowForwardRounded";
 import VerifiedUserOutlinedIcon from "@mui/icons-material/VerifiedUserOutlined";
@@ -23,7 +24,7 @@ const services = [
     title: "Custom Design & 3D Atelier",
     category: "CUSTOM",
     duration: "7–14 Days",
-    image: "/images/services/custom-design-v2.webp",
+    image: "/images/services/editorial/custom-atelier-design.jpg",
     description:
       "Transform a personal heirloom or sketch into a bespoke piece with photorealistic 3D CAD and a wax model preview.",
   },
@@ -39,7 +40,7 @@ const services = [
     title: "Certified Gemological Appraisal",
     category: "GEMOLOGY",
     duration: "24h Lab Passport",
-    image: "/images/services/gemology-v2.webp",
+    image: "/images/services/editorial/gemological-appraisal.jpg",
     description:
       "Diamond mapping, origin verification, synthetic detection, purity assay, and an official insurance passport.",
   },
@@ -47,7 +48,7 @@ const services = [
     title: "Ring Resizing & Metal Refining",
     category: "RESIZING",
     duration: "24–48h Delivery",
-    image: "/images/services/resizing-v2.webp",
+    image: "/images/services/editorial/ring-resizing.jpg",
     description:
       "Resize delicate bands and bridal rings without visible seams or compromising stone security.",
   },
@@ -69,11 +70,19 @@ function serviceMatchesCard(entry: any, service: (typeof services)[number]) {
 }
 
 export default function ServicesPage() {
+  const router = useRouter();
   const [bookingService, setBookingService] = useState<string | null>(null);
   const [serviceFilter, setServiceFilter] = useState("All Specializations");
   const [serviceSearch, setServiceSearch] = useState("");
   const [openFaq, setOpenFaq] = useState(0);
   const [salonOpen, setSalonOpen] = useState(false);
+  useEffect(() => {
+    if (router.isReady && router.query.visit === "gangnam") setSalonOpen(true);
+  }, [router.isReady, router.query.visit]);
+  const closeSalonBooking = () => {
+    setSalonOpen(false);
+    if (router.query.visit === "gangnam") void router.replace("/services", undefined, { shallow: true });
+  };
   const { data } = useQuery(GET_SERVICES, {
     variables: {
       input: {
@@ -209,8 +218,8 @@ export default function ServicesPage() {
             </div>
             <div className="service-hero-photo">
               <img
-                src="/images/stitch/services/hadijam-service-booking-vault-logistics-desktop-modal-close-up-of-goldsmith-hands-using-precision-tweezers-holding-a-sparkling-086.jpg"
-                alt="Korean master jeweler carefully restoring a fine gold heirloom"
+                src="/images/services/editorial/custom-atelier-design.jpg"
+                alt="Sapphire ring design beside a 3D CAD model and precision tools"
               />
               <div className="service-photo-badge">
                 <span>✦</span>
@@ -479,8 +488,8 @@ export default function ServicesPage() {
                   AI LOUPE &amp; METROLOGY SCAN ACTIVE
                 </span>
                 <img
-                  src="/images/stitch/services/hadijam-services-live-calculator-photo-uploaded-state-close-up-precision-shot-of-laser-welding-repair-on-an-antique-intricate--088.jpg"
-                  alt="Precision laser restoration"
+                  src="/images/services/editorial/gemological-appraisal.jpg"
+                  alt="Gemologist examining a sapphire in a bright appraisal lab"
                 />
                 <b>✦ Diagnostic Note</b>
                 <p>
@@ -560,12 +569,12 @@ export default function ServicesPage() {
             </div>
           </div>
           <img
-            src="/images/stitch/services/hadijam-services-live-calculator-photo-uploaded-state-macro-cinematic-photo-of-an-open-black-velvet-bespoke-jewelry-box-displa-097.jpg"
-            alt="Restored heirloom presented in a HaDiJaM jewelry box"
+            src="/images/services/editorial/ring-resizing.jpg"
+            alt="A sapphire ring being measured with precision resizing tools"
           />
         </section>
       </div>
-      <SalonSuiteBooking open={salonOpen} onClose={() => setSalonOpen(false)} />
+      <SalonSuiteBooking open={salonOpen} onClose={closeSalonBooking} />
       {bookingService && (
         <div
           className="modal-backdrop"

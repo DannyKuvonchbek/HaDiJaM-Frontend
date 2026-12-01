@@ -39,12 +39,13 @@ export default function HomePage() {
 			const fallback = featuredProducts[index % featuredProducts.length].image;
 			const category = (supportedCategories.includes(item.productType as ProductCategory) ? item.productType : 'ring') as ProductCategory;
 			const uploadedImage = item.productImages?.[0] ? productImageUrl(item.productImages[0]) : fallback;
+			const displayImage = category === 'ring' ? getProductImage(category, item.productTitle, index, uploadedImage) : uploadedImage;
 			return {
 				id: item._id,
 				title: getProductDisplayTitle(category, item.productTitle, index),
 				subtitle: item.productDesc?.slice(0, 68) || `${item.productType} · verified by HaDiJaM`,
 				price: item.productPrice,
-				image: item.productImages?.[0] ? uploadedImage : getProductImage(category, item.productTitle, index, uploadedImage),
+				image: displayImage,
 				category,
 				badge: 'Maison verified',
 				seller: 'HaDiJaM Maison',

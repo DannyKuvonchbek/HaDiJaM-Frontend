@@ -16,12 +16,12 @@ import { GET_PRODUCTS } from '@/libs/graphql/products';
 import type { ApiProduct, Product, ProductCategory } from '@/libs/types/product';
 import { useLocale } from '@/libs/utils/LocaleProvider';
 
-const categoryShowcase: { label: string; sublabel: string; value: ProductCategory; lots: string; image: string }[] = [
-	{ label: 'Rings', sublabel: 'Solitaire & statement', value: 'ring', lots: '412 Lots', image: '/images/stitch/catalog/hadijam-katalog-marketplace-desktop-bespoke-hand-engraved-monogram-heavy-signet-ring-in-rich-18k-yellow-gold-064.jpg' },
-	{ label: 'Earrings', sublabel: 'Hoops, studs & drops', value: 'earring', lots: '10 Pieces', image: '/images/stitch/products/hadijam-mahsulot-sotuvchi-profili-desktop-pair-of-matching-18k-yellow-gold-halo-stud-earrings-set-with-brilliant-d-074.jpg' },
-	{ label: 'Bracelets', sublabel: 'Bangles & links', value: 'bracelet', lots: '184 Lots', image: '/images/stitch/home/hadijam-bosh-sahifa-homepage-gold-bracelets-037.jpg' },
-	{ label: 'Chains', sublabel: 'Gold chains', value: 'chain', lots: '340 Lots', image: '/images/stitch/home/hadijam-bosh-sahifa-homepage-gold-chains-038.jpg' },
-	{ label: 'Timepieces', sublabel: 'Watches & horology', value: 'watch', lots: '96 Pieces', image: '/images/stitch/catalog/hadijam-katalog-marketplace-desktop-luxury-swiss-yellow-gold-chronometer-watch-with-fluted-bezel-and-gold-pr-062.jpg' },
+const categoryShowcase: { label: string; sublabel: string; value: ProductCategory; image: string }[] = [
+	{ label: 'Rings', sublabel: 'Solitaire & statement', value: 'ring', image: '/images/home/cards/category-rings.jpg' },
+	{ label: 'Earrings', sublabel: 'Hoops, studs & drops', value: 'earring', image: '/images/home/cards/category-earrings.jpg' },
+	{ label: 'Bracelets', sublabel: 'Bangles & links', value: 'bracelet', image: '/images/home/cards/category-bracelets.jpg' },
+	{ label: 'Chains', sublabel: 'Gold chains', value: 'chain', image: '/images/home/cards/category-chains.jpg' },
+	{ label: 'Timepieces', sublabel: 'Watches & horology', value: 'watch', image: '/images/home/cards/category-timepieces.jpg' },
 ];
 
 const metalOptions = ['14K Gold', '18K Yellow Gold', '24K Pure Gold', '18K White Gold', '18K Rose Gold', 'Platinum 950'];
@@ -55,13 +55,14 @@ function toCatalogProduct(item: ApiProduct, index: number): Product {
 	const fallback = featuredProducts[index % featuredProducts.length].image;
 	const category = (['ring', 'necklace', 'bracelet', 'chain', 'brooch', 'earring', 'watch'].includes(item.productType) ? item.productType : 'ring') as ProductCategory;
 	const uploadedImage = item.productImages?.[0] ? productImageUrl(item.productImages[0]) : fallback;
+	const catalogImage = category === 'ring' ? getProductImage(category, item.productTitle, index, uploadedImage) : uploadedImage;
 	return {
 		...featuredProducts[index % featuredProducts.length],
 		id: item._id,
 		title: getProductDisplayTitle(category, item.productTitle, index),
 		price: item.productPrice,
 		subtitle: item.productDesc ?? 'Selected and verified by HaDiJaM',
-		image: item.productImages?.[0] ? uploadedImage : getProductImage(category, item.productTitle, index, uploadedImage),
+		image: catalogImage,
 		category,
 		badge: 'Maison verified',
 		seller: 'Independent atelier',
@@ -177,21 +178,21 @@ export default function CatalogPage() {
 		<div className="marketplace-page">
 			<header className="marketplace-hero section-shell">
 				<nav className="marketplace-breadcrumb" aria-label="Breadcrumb"><span>{t('Home')}</span><b>›</b><span>{t('Marketplace')}</span><b>›</b><strong>{t('Fine Jewelry')}</strong></nav>
-				<div className="marketplace-hero-row"><div><div className="marketplace-edition"><span>{t('Vault Assayed 2025')}</span><i /> {t('Seoul · Geneva · Milan')}</div><h1>{t('HaDiJaM Fine Jewelry Collection')}</h1><p>{t('Explore verified 18K/24K solid gold, rare-cut gemstones, and bespoke creations selected from independent ateliers.')}</p></div><div className="marketplace-stats"><div><small>{t('Certified In-Vault')}</small><strong>{t('1,480+ Pieces')}</strong></div><i /><div><small>{t('Metrological Purity')}</small><strong>99.9% 24K</strong></div></div></div>
+				<div className="marketplace-hero-row"><div><div className="marketplace-edition"><span>{t('HaDiJaM Maison Edit')}</span><i /> {t('Tashkent · Seoul · Geneva')}</div><h1>{t('HaDiJaM Fine Jewelry Collection')}</h1><p>{t('Explore fine gold, considered gemstones, and timepieces from trusted ateliers — selected for craft, quality, and enduring style.')}</p></div><div className="marketplace-stats"><div><small>{t('Gold selection')}</small><strong>18K · 24K</strong></div><i /><div><small>{t('Every piece')}</small><strong>{t('Carefully curated')}</strong></div></div></div>
 			</header>
 
-			<section className="marketplace-categories section-shell" aria-label={t('Shop by category')}>{categoryShowcase.map((category) => <button type="button" key={category.value} className={`marketplace-category ${activeCategory === category.value ? 'active' : ''}`} onClick={() => selectCategory(category.value)}><span className="marketplace-category-image"><img src={category.image} alt="" /><small>{category.lots}</small></span><span className="marketplace-category-copy"><span><strong>{t(category.label)}</strong><small>{t(category.sublabel)}</small></span><b>→</b></span></button>)}</section>
+			<section className="marketplace-categories section-shell" aria-label={t('Shop by category')}>{categoryShowcase.map((category, index) => <button type="button" key={category.value} className={`marketplace-category ${activeCategory === category.value ? 'active' : ''}`} onClick={() => selectCategory(category.value)}><span className="marketplace-category-image"><img src={category.image} alt="" /><small>0{index + 1}</small></span><span className="marketplace-category-copy"><span><strong>{t(category.label)}</strong><small>{t(category.sublabel)}</small></span><b>→</b></span></button>)}</section>
 
 			<section className="marketplace-layout section-shell">
 				<aside className="marketplace-filter-panel">
-					<div className="marketplace-filter-title"><h2><TuneRoundedIcon /> {t('Filter Vault')}</h2><button type="button" onClick={resetFilters}>{t('Reset All')}</button></div>
-					<label className="marketplace-filter-label" htmlFor="market-search">{t('Keyword Assay')}</label>
-					<div className="marketplace-filter-search"><SearchRoundedIcon /><input id="market-search" value={filters.search} onChange={(event) => { setFilters((current) => ({ ...current, search: event.target.value })); setCurrentPage(1); }} placeholder={t('Cut, carat, maison name…')} /></div>
+					<div className="marketplace-filter-title"><h2><TuneRoundedIcon /> {t('Refine your search')}</h2><button type="button" onClick={resetFilters}>{t('Reset All')}</button></div>
+					<label className="marketplace-filter-label" htmlFor="market-search">{t('Search by style or name')}</label>
+					<div className="marketplace-filter-search"><SearchRoundedIcon /><input id="market-search" value={filters.search} onChange={(event) => { setFilters((current) => ({ ...current, search: event.target.value })); setCurrentPage(1); }} placeholder={t('Style, karat, or item name…')} /></div>
 					<div className="marketplace-filter-block"><span className="marketplace-filter-label">{t('Price Range (USD)')}</span><div className="marketplace-price-inputs"><label><span>{t('Min')}</span><input aria-label={t('Minimum price')} type="number" min="0" max={MAX_PRICE} placeholder="$0" value={filters.minPrice} onChange={(event) => { const value = event.target.value === '' ? '' : Math.min(MAX_PRICE, Math.max(0, Number(event.target.value))); setFilters((current) => ({ ...current, minPrice: value })); setCurrentPage(1); }} /></label><span className="marketplace-price-divider">—</span><label><span>{t('Max')}</span><input aria-label={t('Maximum price')} type="number" min="0" max={MAX_PRICE} placeholder={`$${MAX_PRICE.toLocaleString('en-US')}`} value={filters.maxPrice} onChange={(event) => { const value = event.target.value === '' ? '' : Math.min(MAX_PRICE, Math.max(0, Number(event.target.value))); setFilters((current) => ({ ...current, maxPrice: value })); setCurrentPage(1); }} /></label></div><div className="marketplace-range-labels"><span>0</span><span>{t('Up to')} ${MAX_PRICE.toLocaleString('en-US')}</span></div></div>
 					<div className="marketplace-filter-block"><span className="marketplace-filter-label">{t('Alloy & Karat Purity')}</span><div className="marketplace-check-list">{metalOptions.map((metal) => <label key={metal}><input type="checkbox" checked={filters.metals.includes(metal)} onChange={() => toggleFilterValue('metals', metal)} /><span>{metal}</span></label>)}</div></div>
 					<div className="marketplace-filter-block"><span className="marketplace-filter-label">{t('Rare Gemstone Assortment')}</span><div className="marketplace-gem-filters">{gemstoneOptions.map((gem) => <button type="button" aria-pressed={filters.gemstone === gem} className={filters.gemstone === gem ? 'selected' : ''} key={gem} onClick={() => toggleGemstone(gem)}>{gem}</button>)}</div></div>
 					<div className="marketplace-filter-block"><span className="marketplace-filter-label">{t('Independent Certification')}</span><div className="marketplace-check-list">{certificationOptions.map((item, index) => <label key={item}><input type="checkbox" checked={filters.certifications.includes(item)} onChange={() => toggleFilterValue('certifications', item)} /><span>{item}</span><span className="material-symbols-outlined">{index === 0 ? 'verified' : index === 1 ? 'workspace_premium' : 'lock'}</span></label>)}</div></div>
-					<button className="marketplace-apply-button" type="button" onClick={applyFilters}><TuneRoundedIcon />{t('Apply Curated Filters')} <span>({totalProducts})</span></button>
+					<button className="marketplace-apply-button" type="button" onClick={applyFilters}><TuneRoundedIcon />{t('Show matching pieces')} <span>({totalProducts})</span></button>
 					{applied && !isLoading && <p className="marketplace-filter-note" role="status">{t('Filters applied')} · {totalProducts} {t('pieces match your selection.')}</p>}
 				</aside>
 

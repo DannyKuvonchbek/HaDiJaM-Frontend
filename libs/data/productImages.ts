@@ -19,6 +19,10 @@ export const earringProductImages = Array.from({ length: 10 }, (_, index) =>
 	`/images/products/earrings/unsplash-gold-earrings-${String(index + 1).padStart(2, "0")}.jpg`,
 );
 
+export const ringProductImages = Array.from({ length: 9 }, (_, index) =>
+	`/images/products/rings/ring-no-${String(index + 1).padStart(2, "0")}.jpg`,
+);
+
 export function getProductImage(
 	category: ProductCategory | string,
 	title: string,
@@ -29,6 +33,8 @@ export function getProductImage(
 		? chainProductImages
 		: category === "earring"
 			? earringProductImages
+			: category === "ring"
+				? ringProductImages
 			: undefined;
 	if (!images) return fallback;
 	const itemNumber = title.match(/\bno\.?\s*(\d+)\b/i)?.[1];

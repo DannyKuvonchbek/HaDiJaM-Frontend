@@ -42,7 +42,9 @@ export default function ProductPage() {
               remote.productDesc ??
               `${remote.productType} · verified by HaDiJaM`,
             category: remote.productType as ProductCategory,
-            image: remote.productImages?.[0] ? productImageUrl(remote.productImages[0]) : getProductImage(remote.productType, remote.productTitle, 0, product.image),
+            image: remote.productImages?.[0]
+              ? productImageUrl(remote.productImages[0])
+              : getProductImage(remote.productType, remote.productTitle, 0, product.image),
           }
         : product,
     [remote, product],
