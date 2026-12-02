@@ -22,7 +22,7 @@ body,
 body { color: #1B2432; }
 
 /* Navigation */
-.site-header { background: rgba(255,255,255,.97) !important; border-bottom-color: #E1E1E8 !important; box-shadow: 0 5px 22px rgba(45,48,57,.045); }
+.site-header { position: sticky; isolation: isolate; background: #FFFFFF !important; border-bottom-color: #E1E1E8 !important; box-shadow: 0 5px 22px rgba(45,48,57,.045); backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
 .top-ribbon { color: #505D6D !important; background: #F7F7FA !important; border-bottom-color: #E8CCD7 !important; }
 .brand-wordmark strong,.footer-brand-lockup strong { color: #384860 !important; }
 .brand-wordmark small,.footer-brand-lockup small { color: #8A97A8 !important; }
@@ -1797,4 +1797,384 @@ main > section:not(.hero-section):not(.featured-section) { color: #1B2432; }
 .cart-empty { color: #1B2432 !important; }
 .cart-empty :is(h2,h3,p,span) { color: #1B2432 !important; }
 .cart-empty p { color: #657286 !important; }
+
+/* Mobile navigation inherits the new light storefront palette as well. */
+@media (max-width: 760px) {
+  .brand-wordmark strong,
+  .footer-brand-lockup strong {
+    color: #B59437 !important;
+  }
+  .site-header .brand-lockup img,
+  .footer-brand-lockup img {
+    mix-blend-mode: normal !important;
+    filter: none !important;
+  }
+  .mobile-nav {
+    color: #1B2432 !important;
+    background: #FFFFFF !important;
+    border-top-color: #E1E6ED !important;
+  }
+  .mobile-nav a,
+  .mobile-nav > button {
+    color: #1B2432 !important;
+    border-bottom-color: #E7EBF1 !important;
+    font-family: var(--font-jakarta), Arial, sans-serif !important;
+    font-size: 15px !important;
+  }
+  .mobile-nav a span,
+  .mobile-nav > button span {
+    color: #536783 !important;
+  }
+  .mobile-nav a.active {
+    padding-right: 12px;
+    padding-left: 12px;
+    border-radius: 8px;
+    color: #384860 !important;
+    background: #F2F5F8 !important;
+  }
+  .mobile-nav a:active,
+  .mobile-nav > button:active,
+  .mobile-nav a:focus-visible,
+  .mobile-nav > button:focus-visible {
+    color: #384860 !important;
+    background: #F2F5F8 !important;
+  }
+  .mobile-nav-auth {
+    border-bottom-color: #DCE3EC !important;
+  }
+  .mobile-language-picker {
+    color: #536176 !important;
+  }
+  .mobile-language-picker select {
+    color: #1B2432 !important;
+    border-color: #D7DFE9 !important;
+    background: #F7F7FA !important;
+  }
+}
+
+/* Narrow phones: keep the hero title inside its gutter and center the footer brand. */
+@media (max-width: 390px) {
+  .hero-grid {
+    width: calc(100% - 40px) !important;
+    margin-inline: auto !important;
+  }
+  .hero-copy {
+    width: 100%;
+    min-width: 0;
+    padding-inline: 0;
+  }
+  .hero-copy h1 {
+    max-width: 100%;
+    font-size: clamp(34px, 10.2vw, 39px) !important;
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+    overflow-wrap: normal;
+  }
+  .footer-main,
+  .footer-bottom {
+    width: calc(100% - 40px) !important;
+  }
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-brand-lockup {
+    justify-content: center;
+    margin-inline: auto;
+  }
+  .footer-brand p {
+    max-width: 280px;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .footer-main > div:not(.footer-brand) {
+    padding-inline: 4px;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Admin Console: carry the light navy, platinum and gold palette through both desktop and mobile. */
+.admin-console-loading {
+  color: #384860 !important;
+  background: #F7F7FA !important;
+}
+.admin-console {
+  color: #1B2432 !important;
+  background: transparent !important;
+}
+.admin-console-header h1,
+.admin-console-toolbar h2,
+.admin-message-dialog h2,
+.admin-document-dialog h2 {
+  color: #1B2432 !important;
+}
+.admin-console-header p,
+.admin-console-identity small,
+.admin-console-state,
+.admin-subtext,
+.admin-product-cell small,
+.admin-member-cell small,
+.admin-pagination,
+.admin-pagination > span,
+.admin-pagination div > span {
+  color: #596678 !important;
+}
+.admin-console-kicker {
+  color: #A98224 !important;
+}
+.admin-console-identity,
+.admin-console-panel {
+  color: #1B2432 !important;
+  background: #FFFFFF !important;
+  border-color: #DCE3EC !important;
+  box-shadow: 0 12px 36px rgba(35,48,69,.07) !important;
+}
+.admin-console-identity > .material-symbols-outlined {
+  color: #384860 !important;
+}
+.admin-console-notice,
+.admin-console-panel > [role="status"] {
+  color: #72591A !important;
+  background: #FBF8EF !important;
+  border: 1px solid #E6D8AA !important;
+  border-radius: 10px;
+}
+.admin-console-notice button { color: #72591A !important; }
+.admin-console-panel > [role="alert"],
+.admin-console-state.error {
+  color: #8D514D !important;
+  background: #FBF6F5 !important;
+  border-color: #E7D5D2 !important;
+}
+.admin-console-toolbar {
+  color: #1B2432 !important;
+  border-bottom-color: #E1E6ED !important;
+}
+.admin-console-tabs {
+  background: #F2F5F8 !important;
+  border: 1px solid #E1E6ED;
+}
+.admin-console-tabs button {
+  color: #536176 !important;
+}
+.admin-console-tabs button:hover {
+  color: #1B2432 !important;
+  background: #E8EDF3 !important;
+}
+.admin-console-tabs button.active {
+  color: #FFFFFF !important;
+  background: #384860 !important;
+  box-shadow: 0 4px 12px rgba(56,72,96,.16);
+}
+.admin-search,
+.admin-console-toolbar select,
+.admin-console-panel select {
+  color: #1B2432 !important;
+  background: #F7F7FA !important;
+  border-color: #D7DFE9 !important;
+}
+.admin-search span { color: #536783 !important; }
+.admin-search input,
+.admin-console-toolbar select option,
+.admin-console-panel select option {
+  color: #1B2432 !important;
+  background: #FFFFFF !important;
+}
+.admin-search input::placeholder { color: #8993A1 !important; }
+.admin-table-wrap { scrollbar-color: #B8C2D0 #F2F5F8; }
+.admin-table-wrap table { color: #1B2432 !important; }
+.admin-table-wrap th {
+  color: #384860 !important;
+  background: #EEF2F6 !important;
+  border-bottom: 1px solid #DCE3EC;
+}
+.admin-table-wrap td {
+  color: #344255 !important;
+  border-top-color: #E7EBF1 !important;
+}
+.admin-table-wrap > .admin-empty-state {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 16px 20px;
+  color: #596678 !important;
+  text-align: center;
+  line-height: 1.5;
+}
+.admin-table-wrap tbody tr { background: #FFFFFF !important; }
+.admin-table-wrap tbody tr:nth-child(even) { background: #FAFBFC !important; }
+.admin-table-wrap tbody tr:hover { background: #F2F5F8 !important; }
+.admin-table-wrap details summary {
+  color: #384860;
+  cursor: pointer;
+}
+.admin-table-wrap details dl {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 0;
+  color: #344255;
+}
+.admin-table-wrap details dl > div {
+  display: grid;
+  grid-template-columns: minmax(100px, .7fr) minmax(0, 1.3fr);
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid #E7EBF1;
+}
+.admin-table-wrap details dt { color: #536783; font-weight: 600; }
+.admin-table-wrap details dd { margin: 0; overflow-wrap: anywhere; }
+.admin-product-cell img,
+.admin-member-cell img,
+.admin-member-cell > span {
+  background: #EEF2F6 !important;
+}
+.admin-member-cell > span {
+  color: #384860 !important;
+  border: 1px solid #DCE3EC;
+}
+.admin-status { background: #F7F9FB; }
+.admin-status.active {
+  color: #496D55 !important;
+  background: #F1F7F2 !important;
+  border-color: #C9DCCB !important;
+}
+.admin-status.delete,
+.admin-status.block {
+  color: #92564F !important;
+  background: #FBF6F5 !important;
+  border-color: #E7D5D2 !important;
+}
+.admin-status.sold {
+  color: #80631B !important;
+  background: #FBF8EF !important;
+  border-color: #E6D8AA !important;
+}
+.admin-actions button,
+.admin-table-wrap td > button,
+.admin-pagination button {
+  color: #FFFFFF !important;
+  background: #384860 !important;
+  border: 1px solid #384860 !important;
+  box-shadow: 0 3px 10px rgba(56,72,96,.1);
+}
+.admin-actions button:hover,
+.admin-table-wrap td > button:hover,
+.admin-pagination button:not(:disabled):hover {
+  color: #FFFFFF !important;
+  background: #2E3B50 !important;
+  border-color: #2E3B50 !important;
+}
+.admin-actions button.quiet {
+  color: #384860 !important;
+  background: #F6F8FA !important;
+  border-color: #D7DFE9 !important;
+}
+.admin-actions button.danger,
+.admin-table-wrap td > button.danger {
+  color: #92564F !important;
+  background: #FBF6F5 !important;
+  border-color: #E7D5D2 !important;
+}
+.admin-table-wrap td > button.restore,
+.admin-actions button.restore {
+  color: #496D55 !important;
+  background: #F1F7F2 !important;
+  border-color: #C9DCCB !important;
+}
+.admin-actions button:disabled,
+.admin-pagination button:disabled { opacity: .5; }
+.admin-pagination { border-top-color: #E1E6ED !important; }
+.admin-message-backdrop,
+.admin-document-backdrop {
+  background: rgba(27,36,50,.36) !important;
+}
+.admin-message-dialog,
+.admin-document-dialog {
+  color: #1B2432 !important;
+  background: #FFFFFF !important;
+  border: 1px solid #DCE3EC !important;
+  box-shadow: 0 24px 80px rgba(27,36,50,.2) !important;
+}
+.admin-message-dialog p,
+.admin-message-dialog small,
+.admin-document-dialog p,
+.admin-document-dialog [role="status"] { color: #596678 !important; }
+.admin-message-dialog textarea {
+  color: #1B2432 !important;
+  background: #F7F7FA !important;
+  border-color: #D7DFE9 !important;
+}
+.admin-message-dialog textarea::placeholder { color: #8993A1 !important; }
+.admin-message-close {
+  color: #384860 !important;
+  background: #F2F5F8 !important;
+}
+.admin-send-message {
+  color: #FFFFFF !important;
+  background: #384860 !important;
+}
+.admin-send-message:hover { background: #2E3B50 !important; }
+.admin-send-message:disabled { opacity: .55; }
+
+/* AI listing review modal is part of the Admin Console, so keep its controls on the same surfaces. */
+.admin-ai-review-trigger {
+  color: #384860 !important;
+  background: #F6F8FA !important;
+  border-color: #D7DFE9 !important;
+}
+.admin-ai-review-backdrop { background: rgba(27,36,50,.36) !important; }
+.admin-ai-review-dialog {
+  color: #1B2432 !important;
+  background: #FFFFFF !important;
+  border-color: #DCE3EC !important;
+  box-shadow: 0 24px 80px rgba(27,36,50,.2) !important;
+}
+.admin-ai-review-close {
+  color: #384860 !important;
+  background: #F2F5F8 !important;
+  border-color: #D7DFE9 !important;
+}
+.admin-ai-review-eyebrow,
+.admin-ai-review-draft { color: #536783 !important; }
+.admin-ai-review-dialog h2 { color: #1B2432 !important; }
+.admin-ai-review-product,
+.admin-ai-review-intro p,
+.admin-ai-review-result > p,
+.admin-ai-review-result ul,
+.admin-ai-review-result > small { color: #596678 !important; }
+.admin-ai-review-intro,
+.admin-ai-review-result {
+  background: #F7F7FA !important;
+  border-color: #DCE3EC !important;
+}
+.admin-ai-review-intro button,
+.admin-ai-review-actions button.primary {
+  color: #FFFFFF !important;
+  background: #384860 !important;
+}
+.admin-ai-review-actions .secondary {
+  color: #384860 !important;
+  background: #FFFFFF !important;
+  border-color: #D7DFE9 !important;
+}
+.admin-ai-review-draft textarea {
+  color: #1B2432 !important;
+  background: #FFFFFF !important;
+  border-color: #D7DFE9 !important;
+}
+.admin-ai-review-state {
+  color: #72591A !important;
+  background: #FBF8EF !important;
+  border-color: #E6D8AA !important;
+}
+.admin-ai-review-error {
+  color: #8D514D !important;
+  background: #FBF6F5 !important;
+  border-color: #E7D5D2 !important;
+}
+.admin-ai-risk.low { color: #496D55 !important; background: #EAF3EC !important; }
+.admin-ai-risk.review { color: #80631B !important; background: #FBF3D9 !important; }
+.admin-ai-risk.high { color: #92564F !important; background: #F8E9E7 !important; }
 

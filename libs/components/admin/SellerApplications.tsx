@@ -168,11 +168,11 @@ export default function SellerApplications() {
             ))}
           </tbody>
         </table>
-        {records && records.list.length === 0 && <p>No applications found.</p>}
+        {records && records.list.length === 0 && <p className="admin-empty-state">No applications found.</p>}
       </div>
       {selectedDocument && (
-        <div style={{ position: "fixed", inset: 0, zIndex: 1500, background: "rgba(0,0,0,.8)", padding: "3vh 3vw", display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <section role="dialog" aria-modal="true" aria-labelledby="seller-document-title" style={{ background: "#191917", border: "1px solid #48443b", borderRadius: 12, padding: 20, width: "min(1100px, 100%)", maxHeight: "94vh", overflow: "auto" }}>
+        <div className="admin-document-backdrop" style={{ position: "fixed", inset: 0, zIndex: 1500, padding: "3vh 3vw", display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <section className="admin-document-dialog" role="dialog" aria-modal="true" aria-labelledby="seller-document-title" style={{ borderRadius: 12, padding: 20, width: "min(1100px, 100%)", maxHeight: "94vh", overflow: "auto" }}>
             <div className="admin-console-toolbar">
               <h2 id="seller-document-title">{selectedDocument.title}</h2>
               <div className="admin-actions">

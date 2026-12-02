@@ -253,7 +253,7 @@ export default function AdminOperations() {
             ))}
           </tbody>
         </table>
-        {result && !rows.length && <p>No records found.</p>}
+        {result && !rows.length && <p className="admin-empty-state">No records found.</p>}
       </div>
       <footer className="admin-pagination">
         <span>{result?.total ?? 0} records</span>
